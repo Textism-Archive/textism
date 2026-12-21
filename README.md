@@ -35,7 +35,7 @@ their provenance).
 
 [dca]: https://en.wikipedia.org/wiki/Dean_Allen
 [txp]: https://textpattern.com
-[jdc]: https://joeldueck.com/blog/restoring-textism.html
+[jdc]: https://joeldueck.com/blog/2026/restoring-textism.html
 
 ## What’s here
 
