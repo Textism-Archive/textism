@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-era="inertia" data-theme="inertia" data-date="2001-03-08">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: Grep II</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Grep II">
+<meta property="og:url" content="https://textism.org/article/4">
+<meta property="og:description" content="Continuing in tutorial mode, here’s one more bit of text wrangling with Grep. The example text: Kalman, Tibor: Hungary, 1994 Vignelli, Massimo: Italy, 1988 Weingart, Wolfgang: Neptune, 1972 Which…">
+<meta property="og:image" content="https://textism.org/img/card-on-message.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../themes.css">
+<link rel="icon" href="../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../feed">
+<script src="../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../index.html"><span>Textism</span></a>
+<div id="main">
+<article class="post"><h3 class="post-head"><a href="../article/4.html" title="Permanent link">Grep II</a><span class="perm"><a href="../article/4.html">::</a></span> <time datetime="2001-03-08" title="Calculated: the page said “MARCH 8” on 2001-08-16">8 March 2001</time></h3>
+<p>Continuing in tutorial mode, here’s one more bit of text wrangling with Grep.</p><p>The example text:</p><blockquote>Kalman, Tibor: Hungary, 1994<br/>Vignelli, Massimo: Italy, 1988<br/>Weingart, Wolfgang: Neptune, 1972<br/></blockquote><p>Which needs to be in this format: </p><blockquote>Hungary<br/>1994: Tibor Kalman </blockquote><blockquote>Italy<br/>1988: Massimo Vignelli </blockquote><blockquote>Neptune<br/>1972: Wolfgang Weingart </blockquote><p>Swapping around chunks of text, <i>within a single paragraph,</i> may seem impossible to automate. But a freaky good thing about Grep is its ability to assign values to the parts of a search, then reassemble the parts where you choose. In Word, remembering to turn Use Wildcards on, create a search string:</p><blockquote>(*), (*): (*), (*)\n</blockquote><blockquote><i>Definitions:</i><br/> () — parentheses define an <i>expression:</i> part of the search to be marked and remembered<br/>* — an asterisk indicates one or more characters<br/>\n — backslash n is Grep syntax for a line break</blockquote><p>So we’re <b>searching for</b>: (something) comma space (something) colon space (something) comma space (something) line break</p><p>During the search, each instance of (something) is assigned a numeric value and remembered, so it can be called during the replace.</p><p>A replace string:</p><blockquote>\3^l\4: \2 \1^l^l</blockquote><blockquote><i>Definitions:</i><br/>\# — a backslash and a numeral indicate a found expression and its numeric value<br/>^l — caret l is Word’s wonky syntax for a line break</blockquote><p>So we’re <b>replacing with</b>: (third something) line break (fourth something) colon space (second something) space (first something) line break line break</p><p>Try it out. You will swoon.</p>
+</article>
+<hr class="rule">
+<p class="nav"><a href="../article/30.html">&#8592; To the Malls</a> | <a href="../index.html?top=a4">Home</a> | <a href="../article/32.html">Click &#8594;</a></p>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../archive.html">All posts</a> &middot; <a href="../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../";</script>
+<script src="../sidebars.js"></script>
+</body>
+</html>

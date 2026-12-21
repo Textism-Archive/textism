@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-era="theft" data-theme="theft" data-date="2002-12-13">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: Textile</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Textile">
+<meta property="og:url" content="https://textism.org/article/648">
+<meta property="og:description" content="For years I’ve been trying to imagine a bulletproof web-based plaintext-to-HTML system, one that respects typographic standards and the correct presentation of non-standard characters, as well as…">
+<meta property="og:image" content="https://textism.org/img/card-theft.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../themes.css">
+<link rel="icon" href="../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../feed">
+<script src="../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../index.html"><span>Textism</span></a>
+<div id="main">
+<article class="post"><h3 class="post-head"><a href="../article/648.html" title="Permanent link">Textile</a><span class="perm"><a href="../article/648.html">::</a></span> <time datetime="2002-12-13">13 December 2002</time></h3>
+<p>For years I’ve been trying to imagine a bulletproof web-based plaintext-to-<span class="caps">HTML</span> system, one that respects typographic standards and the correct presentation of non-standard characters, as well as structured markup, without the writer having to think (or having to have learned) very much about it. Ideally such a system would mimic the functions in the <a href="../resources/9.html?at=2002-12-13" title="Textism › Single Serving › Scripted Writing f...">web writing Applescripts</a> available from this site, which were created with the same ideal in mind; those scripts make writing text for the web a snap, but only for those working on the Mac platform, and, as the scripts require a standalone application to run, they impose what feels like an unnecessary third step in between writing and publishing. Ideally, one should be able to write, hit send, and be done.</p>
+<p>Of course many current content management systems allow you to do just that – write, format and publish in one place – but none offer a complete and unfussy way to ensure the typographic and structural standards mentioned above, nor do <s style="color:gray">any</s> all offer easy methods to produce textual niceties (such as, say, numbered and bulleted lists or block-quoted paragraphs) available in word processors to those who don’t want (or don’t know how) to type out a lot of <span class="caps">HTML</span> tags. [Revised: I was ignorant of <a href="https://web.archive.org/web/20021213/http://www.decafbad.com/twiki/bin/view/Main/MTWikiFormatPlugin">this</a> and <a href="https://web.archive.org/web/20021213/http://www.zope.org/Documentation/Articles/STX">this</a>, both of which integrate with specific <span class="caps">CMS</span>s]</p>
+<p>So I’ve come up with <a href="../tools/textile.html?at=2002-12-13" title="Textism › Tools › Textile">Textile</a>, a humane web text generator.<br/>
+	You can try it out with some <a href="../tools/textile/index-sample-1.html" title="Textism › Tools › Textile">preloaded sample text</a>, or type in whatever you like to see how it works. Go ahead, format some text. Go on. Let me know where it lets you down.</p>
+<p>What it’s supposed to do: </p>
+<ol>
+<li>Convert non-standard characters to <span class="caps">HTML</span> entities, ensuring proper display on different browsers and operating systems (ôîûÖÏÜ).</li>
+<li>Offer (for now a fairly short list) of automatic conversions from plain text conventions left over from the manual typewriter to their typographic equivalents (two hyphens become an em dash, one hyphen surrounded by spaces becomes an en dash, etc.).</li>
+<li>Ensure that problematic characters such as the ampersand are converted to an entity where necessary.</li>
+<li>Convert straight single and double quote marks to their typographic ‘curled’ equivalents in readable text, while leaving quote marks required by <span class="caps">HTML</span> untouched. (The witheringly talented <a href="https://web.archive.org/web/20021213/http://daringfireball.net/" title="Daring Fireball">John Gruber</a> has written a <a href="https://web.archive.org/web/20021213/http://daringfireball.net/projects/smartypants/" title="Daring Fireball Projects: SmartyPants">Moveable Type plugin</a> in Perl that does this sort of quote ‘education’; Textile is written in <span class="caps">PHP</span> and it uses a different text-scouring method, but it owes a lot to the example of John’s excellent script.)</li>
+<li>Offer quick ways to delineate text structure, without typing out tags. Headers, list, and blockquote tags are wrapped automatically simply by typing two or three characters at the beginning of a paragraph. Paragraph tags and linebreaks are handled automatically.</li>
+<li>Offer shortcuts to style text (bold, italic) that may save minutes over the course of a lifetime.</li>
+<li>For the raised pinky set: automatic application of a <span class="caps">CSS</span> style called ‘caps’ to strings of three or more <span class="caps">UPPERCASE</span> letters.</li>
+</ol>
+<p>It’s part of Textpattern. Which will be ready some day.</p>
+</article>
+<hr class="rule">
+<p class="nav"><a href="../article/647.html">&#8592; My Christmas List</a> | <a href="../index.html?top=a648">Home</a> | <a href="../article/649.html">Five &#8594;</a></p>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../archive.html">All posts</a> &middot; <a href="../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../";</script>
+<script src="../sidebars.js"></script>
+</body>
+</html>

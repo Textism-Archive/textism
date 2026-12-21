@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-era="theft" data-theme="theft" data-date="2002-11-30">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: Google Hilite</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google Hilite">
+<meta property="og:url" content="https://textism.org/article/638">
+<meta property="og:description" content="I saw that young Dr Levine (the hardest working human in modern pediatrics) had implemented a very suave bit of scripting, one that highlights the search terms that bring people to his site via…">
+<meta property="og:image" content="https://textism.org/img/card-theft.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../themes.css">
+<link rel="icon" href="../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../feed">
+<script src="../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../index.html"><span>Textism</span></a>
+<div id="main">
+<article class="post"><h3 class="post-head"><a href="../article/638.html" title="Permanent link">Google Hilite</a><span class="perm"><a href="../article/638.html">::</a></span> <time datetime="2002-11-30">30 November 2002</time></h3>
+<p>I saw that young <a class="outgoing" href="https://web.archive.org/web/20021130/http://q.queso.com/" title="Q Daily News">Dr Levine</a> (the hardest working human in modern pediatrics) had implemented a very suave bit of scripting, one that highlights the search terms that bring people to his site via Google.</p>
+<p>I was like <span class="caps">WHOAH DOOD</span> and he was all <span class="caps">LAHLAH LOOK AT ME</span> and I was all <span class="caps">NOT EVEN</span> and he was all <span class="caps">LOOKIT MY GOOGLE THING</span> and I’m like <span class="caps">NO WAY DOOD</span> and he’s like <span class="caps">NYAH NYAH</span> and I’m like</p>
+<p><code>
+&lt;?php<br/>
+function google_hilite($text) {<br/>
+$ref = urldecode($_SERVER[HTTP_REFERER]);<br/>
+if (preg_match('/^http:\/\/w?w?w?\.?google.*/i',$ref)) {<br/>
+$query = preg_replace('/^.*q=([^&amp;]+)&amp;?.*$/i','$1',$ref);<br/>
+$query = preg_replace('/\'|"/','',$query);<br/>
+$query_array = preg_split ("/[\s,\+\.]+/",$query);<br/>
+foreach($query_array as $b){<br/>
+if (!preg_match('/&lt;.+&gt;/',$text)) {<br/>
+$text = preg_replace(<br/>
+'/(\b'.$b.'\b)/i',<br/>
+'&lt;span class="hilite"&gt;$1&lt;/span&gt;',<br/>
+$text);  <br/>
+} else {<br/>
+$text = preg_replace(<br/>
+'/(?&lt;=&gt;)([^&lt;]+)?(\b'.$b.'\b)/i',<br/>
+'$1&lt;span class="hilite"&gt;$2&lt;/span&gt;',<br/>
+$text);<br/>
+}<br/>
+}<br/>
+}<br/>
+return $text;<br/>
+}<br/>
+?&gt;
+</code></p>
+<p>Some documentation and an ancillary script are <a href="../media/tools/google_hilite/google_hilite.txt" title="source">here</a>.</p>
+<p>To see Google Hilite in action, click through the first result on a Google search for <a class="outgoing" href="https://web.archive.org/web/20021130/http://www.google.com/search?client=googlet&amp;q=fuck%20me" title="Google Search: fuck me">fuck me</a> (after the ‘sponsored link’) or the fifth (!) result for <a class="outgoing" href="https://web.archive.org/web/20021130/http://www.google.com/search?hl=en&amp;lr=&amp;ie=ISO-8859-1&amp;client=googlet&amp;q=verisign" title="Google Search: verisign">Verisign</a>.</p>
+<p>NB: The examples cited above weren’t working for a few hours on Sunday, owing to a cockup by the author.</p>
+<p><span class="caps">UPDATE</span>: Using this is much simpler than I may have indicated. Google Hilite can be used on just about any page, so long as PHP is running on the server. <a href="../tools/google_hilite/index.html">Further details and a download</a>.</p>
+</article>
+<hr class="rule">
+<p class="nav"><a href="../article/637.html">&#8592; At 3:21 PM</a> | <a href="../index.html?top=a638">Home</a> | <a href="../article/640.html">Not That Kind &#8594;</a></p>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../archive.html">All posts</a> &middot; <a href="../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../";</script>
+<script src="../sidebars.js"></script>
+</body>
+</html>

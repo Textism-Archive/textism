@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-era="theft" data-theme="theft" data-date="2002-02-04">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: Scripted Writing for the Web</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Scripted Writing for the Web">
+<meta property="og:url" content="https://textism.org/article/9">
+<meta property="og:description" content="Writing is hard. Writing web text is a pain in the ass, at least if you’re concerned about typographic standards, consistent formatting and predictable rendering of text in a variety of browsers.…">
+<meta property="og:image" content="https://textism.org/img/card-theft.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../themes.css">
+<link rel="icon" href="../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../feed">
+<script src="../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../index.html"><span>Textism</span></a>
+<div id="main">
+<article class="post"><h3 class="post-head"><a href="../article/9.html" title="Permanent link">Scripted Writing for the Web</a><span class="perm"><a href="../article/9.html">::</a></span> <time datetime="2002-02-04" title="Calculated: the page said “FEBRUARY 4” on 2003-01-19">4 February 2002</time></h3>
+<p>Writing is hard. Writing web text is a pain in the ass, at least if you’re concerned about typographic standards, consistent formatting and predictable rendering of text in a variety of browsers. These scripts make it a bit less so.</p>
+<p><em>What They Are</em> · AppleScripts designed to aid in the production of text for the web. </p>
+<p><em>What’s Needed to Run Them</em> · A computer running Mac OSX or Classic MacOS, and a copy of <a href="https://web.archive.org/web/20020204/http://www.tex-edit.com/" title="Tex-Edit Plus Homepage">Tex-Edit Plus</a>, Tom Bender’s excellent shareware text editor. </p>
+<p><em>How to Install</em> · Simply copy to the Scripts subfolder inside the Tex-Edit Plus folder. It would be advised to remove any other scripts you do not plan to use, in case of possible conflicts with the keyboard shortcuts that fire the scripts.</p>
+<p><em>How to Use</em> · For the most part you can simply write as you would in any word processor (or, indeed, paste text into Tex-Edit Plus from another program), then run the Preflight Cruncher script to convert to <span class="caps">HTML</span> text. </p>
+<p>A brief introduction to the scripts:</p>
+<h3>Basic Writing Scripts</h3>
+<p><strong>Block Quote</strong> (cmd-shift-Q) will toggle the indent of the current paragraph at the left margin. When run through the Preflight Cruncher script, indented paragraphs are wrapped in &lt;blockquote&gt; tags.</p>
+<p>Use <strong>Georgify</strong> (cmd-shift-G) to convert your document to 17 pt Georgia with generous leading, a good setup for writing onscreen. This script also makes <span class="caps">HTML</span> tags small and a different colour, making reading your text a little less noisy. </p>
+<p><strong>URL Grabber</strong> (cmd-shift-U) quickly makes selected text into a hyperlink pointed at whatever page is loaded in the front window of your web browser.</p>
+<p>Use <strong>URL Wrapper</strong> (cmd-shift-H) to make a hyperlink of selected text manually.</p>
+<h3>Advanced Formatting Scripts</h3>
+<p><strong>Block Tagger</strong> (cmd-shift-B) is useful for headings and special paragraphs that don’t require &lt;p&gt; tags. You need not select the entire paragraph for this to work: simply fire the script while the insertion point is in a paragraph.</p>
+<p><strong>Phrase Tagger</strong> (cmd-shift-T) will wrap tags around the current selected text. This is most useful for &lt;span class=""&gt; tags that format ranges of text within blocks.</p>
+<p><strong>List From Text</strong> (cmd-shift-L) will convert a range of paragraphs into a bulletted or numeric list.</p>
+<h3>Final Conversion</h3>
+<p>Here’s what <strong>Preflight Cruncher</strong> (cmd-shift-C) does:</p>
+<ul>
+<li>Wraps <span class="caps">HTML</span> tags around styled text (italic, bold, underline, etc.).</li>
+<li>Converts nonstandard glyphs (accented characters, analphabetic symbols and punctuation) to the coded entities more likely to render correctly in different browsers and on different operating systems.</li>
+<li>Wraps &lt;p&gt; tags around obvious paragraphs (text followed by two carriage returns) with no existing block-level formatting tags (h1, h3, blockquote, etc.) applied. 
+</li>
+<li>Assumes text followed by a single carriage return indicates a line break within a paragraph, in which case the &lt;br&gt; tag is introduced.</li>
+<li>Wraps &lt;blockquote&gt; tags around any paragraphs indented at the left margin, i.e., those on which the Block Quote script has been run.</li>
+</ul>
+<p><a href="https://web.archive.org/web/20020204/http://www.textism.com/resources/textismv2.sit.hqx">Download Version 2 Here</a>
+<br/>
+Updated 4 Feb, 2002
+</p>
+</article>
+<hr class="rule">
+<p class="nav"><a href="../article/448.html">&#8592; Scatter</a> | <a href="../index.html?top=a9">Home</a> | <a href="../article/449.html">Go Shaggy, Go Scooby &#8594;</a></p>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../archive.html">All posts</a> &middot; <a href="../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../";</script>
+<script src="../sidebars.js"></script>
+</body>
+</html>

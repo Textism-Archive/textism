@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-era="helvetica" data-theme="helvetica" data-date="2008-04-07">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: Renderance</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Renderance">
+<meta property="og:url" content="https://textism.org/2008/04/07/renderance">
+<meta property="og:description" content="Safari: right face, bad kern Here’s a seemingly insurmountable, earth-in-the-balance problem I could use some help with. Safari evidently has no trouble rendering a standard, Apple-installed font…">
+<meta property="og:image" content="https://textism.org/img/card-helvetica.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../../themes.css">
+<link rel="icon" href="../../../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../../../feed">
+<script src="../../../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../../../index.html"><span>Textism</span></a>
+<div id="main">
+<article class="post"><h3 class="post-head"><a href="../../../2008/04/07/renderance.html" title="Permanent link">Renderance</a><span class="perm"><a href="../../../2008/04/07/renderance.html">::</a></span> <time datetime="2008-04-07">7 Apr 2008, 11am</time></h3>
+<p><span class="outright"><img alt="Safari kerning" height="70" loading="lazy" src="../../../media/img/safarikern.png" width="85"/><br/>Safari: right face, bad kern</span></p>
+<p>Here’s a seemingly insurmountable, earth-in-the-balance problem I could use some help with. Safari evidently has no trouble rendering a standard, Apple-installed font face like Helvetica Neue Light when it’s named in <span class="caps">CSS</span> by its PostScript handle ‘HelveticaNeue-Light’, but it ignores the font’s metrics and kerns letter pairs like David Carson on a bad day. I’d thought <a href="https://web.archive.org/web/20080407/http://en.wikipedia.org/wiki/Core_Text" title="Wikipedia article on Apple's Core Text technology">Core Text</a> was a system-wide thing these days, but then I’ve been out of it for awhile.</p>
+<p><span class="outright"><img alt="Firefox kerning" height="70" loading="lazy" src="../../../media/img/firefoxkern.png" width="85"/><br/>Firefox: wrong face, decent kern</span></p>
+<p>Firefox and other mozilla browsers, on the other hand, <em>won’t</em> render a standard, Apple-installed font like Helvetica Neue Light, cascading past it to the plain Roman, however the kerning seems to be respected.</p>
+<p>I’ve tried using <a href="https://web.archive.org/web/20080407/http://www.alistapart.com/articles/cssatten/" title="A List Apart article on @font-face">@font-face</a> rules to refer to a TrueType file of the font, but then it just gets weirder: Safari loads it, but the metrics are even more wonky. Firefox (as of the 3.0b5 I’m using) won’t load the .ttf file at all.</p>
+<p>As Fielding Goodney¹ <span class="outright">¹Martin Amis, <cite>Money</cite></span>would have it, ‘I hate it when I can’t <em>figure</em> things’. Any browser geeks out there who can shed some light on this, or suggest workarounds? (Other than doing pictures of words that is, not keen on that.) Dean at this domain. Thanks in advance.</p>
+<p><span class="caps">UPDATE</span>  <a href="https://web.archive.org/web/20080407/http://blog.kno.at/">Christian Knoflach</a> points out that Firefox 2, unlike Firefox 3 beta, <em>will</em> render any system font as long as you reference its screen name, e.g., “Helvetica Neue Light”, but FF2 still has Safari’s bad letterspacing problem. Here’s hoping the release version of Firefox 3 will solve both issues, and all will be good and right for the seventeen of us in the world who care about this sort of malarkey.</p>
+<p><span class="caps">UPDATE</span> 2  Evidently kerning in Safari has been an <a href="https://web.archive.org/web/20080407/http://bugs.webkit.org/show_bug.cgi?id=6136">issue of complaint</a> for some time (thx Daniele). </p>
+<p><span class="caps">UPDATE</span> <span class="caps">THE</span> <span class="caps">LAST </span> <a href="https://web.archive.org/web/20080407/http://l-c-n.com/">Philippe Wittenbergh</a> (and a few others I stupidly brushed off earlier for suggesting font-weight was the way to do it) says that FF3 beta <em>does</em> know what it’s doing when it comes to rendering different weights (and not simply shaving off pixels as older browsers have done):</p>
+<blockquote>
+<p>What Gecko 1.9 (Firefox 3) does is correct by the logic of <span class="caps">CSS</span>.</p>
+<p>You select a font ‘family’ (Helvetica Neue), and then a specific face (by font-weight in this case).</p>
+<p>p {font-family: ‘Helvetica Neue’,  sans-serif; font-weight: 300;}</p>
+<p>This will work correctly in Gecko and, when it comes out, Safari 3.2 (full support for various font-weights was only checked in in Webkit last Friday, 2008.04.04).</p>
+<p>Add ‘HelveticaNeue-Light’ for backwards compatibility with older browsers.</p>
+</blockquote>
+<p>So Safari in the near future, and looky here. Firefox 3.0b5, you beautiful bastard you:</p>
+<p><img alt="Firefox 3b5 light helv neue kerning" height="74" loading="lazy" src="../../../media/img/ff3b5kerning.png" width="213"/></p>
+<p>Still looks like complete pants on Windows, but no surprises there. Thanks to all for the tips.</p>
+</article>
+<hr class="rule">
+<p class="nav"><a href="../../../2008/04/06/idea.for.a.hot.vertical.html">&#8592; Idea for a hot vertical</a> | <a href="../../../index.html?top=d2008-04-07-renderance">Home</a> | <a href="../../../2008/04/08/shift.cmd.cover.html">Shift-Cmd-Cover &#8594;</a></p>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../../../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../../../archive.html">All posts</a> &middot; <a href="../../../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../../../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../../../";</script>
+<script src="../../../sidebars.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+p.sidelink
+{
+	color: black;
+	font-family: Verdana, Arial, Helvetica, Swiss, SunSans-Regular;
+	font-size: 10px;
+	line-height: 14px;
+	text-decoration: none;
+}
+
+ .sidelink 
+ {
+ 	color: black;
+ 	font-family: Verdana, Arial, Helvetica, Swiss, SunSans-Regular;
+ 	font-size: 10px;
+ 	line-height: 14px;
+ 	text-decoration: none;
+ }
+
+ p.mono14px 
+ {
+ 	color: #000;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 13px;
+ 	line-height: 20px;
+ 	text-decoration: none;
+ }
+
+ p.mono14pxGris 
+ {
+ 	color: #666;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 13px;
+ 	line-height: 20px;
+ 	text-decoration: none;
+ }
+
+ span.mono14pxGris 
+ {
+ 	color: #666;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 13px;
+ 	line-height: 20px;
+ 	text-decoration: none;
+ }
+
+ p.monocentre 
+ {
+ 	color: #000;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 13px;
+ 	line-height: 20px;
+ 	text-align: center;
+ 	text-decoration: none;
+ }
+
+ p.sans10-16 
+ {
+ 	color: #000;
+ 	font-family: Verdana, Arial, Helvetica, sans-serif;
+ 	font-size: 10px;
+ 	line-height: 16px;
+ 	text-decoration: none;
+ }
+
+ span.Mono14pxLsp 
+ {
+ 	color: #000;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 13px;
+ 	font-weight: normal;
+ 	letter-spacing: 0.1em;
+ 	line-height: 20px;
+ 	text-decoration: none;
+ }
+
+ span.titlecaps 
+ {
+ 	color: #000;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 13px;
+ 	font-weight: normal;
+ 	letter-spacing: 0.1em;
+ 	line-height: 20px;
+ 	text-decoration: none;
+ }
+
+ p.mono14pxInd 
+{
+	color: #000000;
+	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+	font-size: 13px;
+	line-height: 20px;
+	margin-left: 24px;
+	text-decoration: none;
+	letter-spacing: normal;
+	
+}
+
+ p.mono14px2 
+ {
+ 	color: #444;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 11px;
+ 	line-height: 20px;
+ 	margin-left: 24px;
+ 	text-decoration: none;
+ }
+
+ span.caps 
+ {
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 12px;
+ 	font-weight: normal;
+ 	letter-spacing: 1px;
+ }
+
+ h3 
+ {
+ 	color: #000;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 16px;
+ 	font-weight: normal;
+ 	line-height: 20px;
+ 	text-decoration: none;
+ }
+
+ p.onmessage 
+ {
+ 	color: #000;
+ 	font-family: Georgia, Verdana, Tahoma, "InterFace DaMa", Helvetica;
+ 	font-size: 14px;
+ 	line-height: 20px;
+ 	margin-bottom: 30px;
+ 	text-decoration: none;
+ }
+
+ a 
+ {
+ 	color: #000000;
+ 	text-decoration: none;
+ }
+
+ a.grey 
+ {
+ 	color: #996633;
+ 	text-decoration: none;
+ }
+
+ a:hover { text-decoration: underline; }
+
+ a:visited { color: #666; }
+
+ span.funny 
+ {
+ 	color: #009;
+ 	font-size: 130%;
+ 	text-decoration: none;
+ }
+
+ span.notbad 
+ {
+ 	color: #C00;
+ 	font-size: 130%;
+ 	text-decoration: none;
+ }
+
+ span.serious 
+ {
+ 	color: #006633;
+ 	font-size: 130%;
+ 	text-decoration: none;
+ }
+
+ span.tooclever 
+ {
+ 	color: #F63;
+ 	font-size: 130%;
+ 	text-decoration: none;
+ }
+
+ p 
+ {
+ 	color: #000;
+ 	font-family: Georgia, Times, "Times New Roman", Verdana, Tahoma, Helvetica;
+ 	font-size: 14px;
+ 	line-height: 20px;
+ 	text-decoration: none;
+ }
+
+ blockquote, ol, ul, li 
+ {
+ 	color: #000;
+ 	font-family: Georgia, Times, "Times New Roman", Verdana, Tahoma, Helvetica;
+ 	font-size: 14px;
+ 	line-height: 20px;
+ 	margin-left: 22px;
+ 	text-decoration: none;
+ }
+
+ 

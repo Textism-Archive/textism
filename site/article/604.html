@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en" data-era="theft" data-theme="theft" data-date="2002-10-10">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: Interactivity</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Interactivity">
+<meta property="og:url" content="https://textism.org/article/604">
+<meta property="og:description" content="For quite practical (that is to say, not frivolous or completely dunderheaded) reasons, much of today was spent combing through old PHP, folding some layabout code into the Textism Publishing Engine…">
+<meta property="og:image" content="https://textism.org/img/card-theft.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../themes.css">
+<link rel="icon" href="../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../feed">
+<script src="../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../index.html"><span>Textism</span></a>
+<div id="main">
+<article class="post"><h3 class="post-head"><a href="../article/604.html" title="Permanent link">Interactivity</a><span class="perm"><a href="../article/604.html">::</a></span> <time datetime="2002-10-10">10 October 2002</time></h3>
+<p>For quite practical (that is to say, not frivolous or completely dunderheaded) reasons, much of today was spent combing through old <span class="caps">PHP</span>, folding some layabout code into the Textism Publishing Engine (codenamed <a href="https://web.archive.org/web/20021010/http://www.textpattern.com/" title="textpattern - writing tools for the web">Textpattern</a>), in particular the commenting system that ran here sporadically last year. Back then it was duct tape and baling wire holding it together; now the various bits have been streamlined into something resembling a cohesive whole, albeit one assembled by zealous bureaucrats on an encounter weekend – all flipcharts, Nerf Bats and tears.</p>
+<p>One big accomplishment of the day was figuring out how to prevent the resubmission of form data when a window is refreshed/reloaded. Figuring this out brought much joyful relief; so much so that I flung open the windows, inhaled deeply, hunched over, and played air guitar for thirty seconds. </p>
+<p>Anyway, it (the commenting thing) needs to be tested out, and this is where you come in. Complete, if you would, the following assertion:</p>
+<p><span class="gone" title="Not archived">People who ___ should ___, because ___.</span> <span class="caps">[178]</span></p>
+<section class="comments"><h3>People who ___ should ___, because ___.Go to comment form</h3><ol>
+<li id="c000605" style="margin-top: 2em;">
+	People who critisize designer's work, without the slikk or expirence to do so, should be tollerated, only so much, because, while it may seem easy to them, design can be damned difficult.<br/>
+<small>— John Newman · 11:00pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000606" style="margin-top: 2em;">
+	blog, flogged, they're doggs<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://radio.weblogs.com/0101365/">Chris</a> · 11:20pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000607" style="margin-top: 2em;">
+	People who use Netscape Navigator 4.x should be (chided, laughed at, ignored, shown the folly of their ways, taken off your Christmas list, forced to listen to Barry Manilow, etc.), because it sucks.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.riethmann.com">Nathaniel Riethmann</a> · 11:21pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000608" style="margin-top: 2em;">
+	People who play Mad Libs should be second guessed, because folks who supply answers when they don't understand the question are hopelessly blank.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.snottybitch.com">Zesmerelda</a> · 11:22pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000609" style="margin-top: 2em;">
+	People who fart silently but deadly should be called out publicly because silent farts smell far worse than audible farts.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.blurbomat.com">blurbedintooblivion</a> · 11:39pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000610" style="margin-top: 2em;">
+	People... who? Public should be slaughtered.<br/>
+<br/>
+Because?<br/>
+<br/>
+Nothing.<br/>
+<small>— Brandon · 11:39pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000611" style="margin-top: 2em;">
+	People who have hairy backs should be forced to keep their shirt on at the beach, because others would like to stomach their lunch.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.reddeyez.com">Ryan Carter</a> · 11:39pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000612" style="margin-top: 2em;">
+	People who kiss should be kissed back, and again a second time (just to be sure neither of you were dreaming), because you never know when you'll get your next kiss, and neither do they.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.desiremedia.com/austin/">Austin</a> · 11:40pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000613" style="margin-top: 2em;">
+	People who think they are clever should be self-disciplined because they are otherwise likely to go on and on and on and on. Forever. And so on. Yes.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.skolnick.org/justin/">Justin</a> · 11:46pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000614" style="margin-top: 2em;">
+	People who are made of purple should be made of purple, because they are made of purple.<br/>
+<small>— Blinky McDaniels · 11:52pm, 10 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000615" style="margin-top: 2em;">
+	People who force comments to open in new windows should be shot^H^H^H^H gently reminded of the error of their ways, because target="_blank" is so 20th century and they are better than that.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://diveintomark.org/">Mark Pilgrim</a> · 12:00am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000616" style="margin-top: 2em;">
+	People who write funky Javascript redirects should test their work in Opera, because its scripting support sucks but it has rabidly loyal fans.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://diveintomark.org/">Mark Pilgrim</a> · 12:02am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000617" style="margin-top: 2em;">
+	In no particular order, my answers are:<br/>
+<br/>
+read<br/>
+<br/>
+captive<br/>
+<br/>
+stochastic<br/>
+<small>— Brian · 12:02am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000618" style="margin-top: 2em;">
+	People who post shit on strangers' web sites should be suspended by their shoelaces from the London Eye for a week or so because posting shit is not a very nice thing to do. It isn't. My son posted shit on the bathroom wall at school. He didn't get suspended by his shoelaces from the London Eye, but I told him that he should have been. I'm serious. String him up there for a week. He'd learn some respect then. There's no way he'd post shit anywhere again if he was strung up by his shoelaces from the London Eye for a week or so.<br/>
+<small>— SRH · 12:08am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000619" style="margin-top: 2em;">
+	People who lack imagination (me, for instance) should be prevented from completing statements such as this because they add nothing to the discussion.<br/>
+<small>— cmb · 12:11am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000620" style="margin-top: 2em;">
+	People who piss into the wind should be shot because they are <a href="https://web.archive.org/web/20021010/http://www.thevoiceofreason.com/2002/No57/BushIdiot.htm">too stupid for words</a>.<br/>
+<small>— Ray · 12:20am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000621" style="margin-top: 2em;">
+	People who malkovich should be malkovich, because malkovich.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://bionicbrian.com">Brian</a> · 12:44am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000622" style="margin-top: 2em;">
+	People who are lost should be left to wander, worry, and wait before they are found, because being lost provides great opportunities for contemplating direction, distance, and demise.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://be-all.net">mbeall</a> · 12:52am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000623" style="margin-top: 2em;">
+	People who shave should exfoliate beforehand, because it makes the shaving that much more smooth and pleasant.<br/>
+<small>— Dave · 12:52am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000624" style="margin-top: 2em;">
+	...do, ...not ...I don't<br/>
+<small>— Barker · 1:17am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000625" style="margin-top: 2em;">
+	People who act really mean should die, because that's my way.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.phrogger.com/kaiser/">kaiser</a> · 1:18am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000626" style="margin-top: 2em;">
+	people who get on in this world are the people who get up and look for the circumstances they want, and, if they can't find them, make them.<br/>
+<i>George Bernard Shaw</i><br/>
+<small>— Rich Carroll · 1:20am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000627" style="margin-top: 2em;">
+	People who &lt;i&gt; should &lt;/i&gt;. Because.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.provenanceunknown.com">matt</a> · 1:33am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000628" style="margin-top: 2em;">
+	People who enjoyed the movie <i>AI</i> should be frozen because aliens might dig us up in 4,000 years, and they should be the ones to experience it.<br/>
+<small>— britt · 1:34am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000629" style="margin-top: 2em;">
+	People who know about such things should explain why <a href="#000627">this comment</a> isn't displayed (at least not in IE5/Mac), because I'm damn curious.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.provenanceunknown.com/">matt</a> · 1:47am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000630" style="margin-top: 2em;">
+	People who read the internet should remember to blink occasionally, because otherwise their eyeballs get all dried out.<br/>
+<small>— Mr. Velocipede · 2:02am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000631" style="margin-top: 2em;">
+	people who come here just to glance at oliver should send him biscuits.<br/>
+<small>— ms · 2:03am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000632" style="margin-top: 2em;">
+	People who use empty unneccesary tags (think "&lt;p&gt;&amp;#160;&lt;/p&gt;) for layout, where css would be better should fix that, because, frankly, by now they should know better.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://david.medovoy.com">david</a> · 2:38am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000633" style="margin-top: 2em;">
+	People who can't read <a href="#000627">this comment</a> should not feel left out, because I have no idea what it say's either...ie6PC.<br/>
+<small>— Ray · 2:41am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000634" style="margin-top: 2em;">
+	People who live in glass houses shouldn't look a gift horse in the mouth because you can't make him drink.<br/>
+<small>— Gulliver · 2:46am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000635" style="margin-top: 2em;">
+	People who make nice little 'commenting things' like this should share the code with the rest of us because he's a wonderfully, warm, compassionate and loving human being who has a dog with no shame.<br/>
+<small>— Ray ... again 8 ) · 2:47am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000636" style="margin-top: 2em;">
+	People who live in really cool places (like the south of France) should send bottles of fine wine to their faithful readers because ... because ... aaaaagh ... because .... well ... just because.<br/>
+<small>— Ray ... I can't stop · 2:52am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000637" style="margin-top: 2em;">
+	People who fart should carry around an extinguisher, because the carpet is in danger.<br/>
+<small>— Roxanne · 2:53am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000638" style="margin-top: 2em;">
+	People who are lucky enough (like me) to be in love with the woman of their dreams (my wife) should tell the world about it every once in awhile because it's like eating your wheaties...it's the right thing to do.<br/>
+<small>— Ray ... last one...I promise ; | · 2:54am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000639" style="margin-top: 2em;">
+	People who ___answer this assertion with anything other than platitudes and cliches and important sounding (while meaning nothing) blather___<br/>
+<br/>
+should ___shut the fuck up. Oh and pack the fudge of the cunt who finds it rather droll to have visitors to his website play MadLibs. Nice to see you in the 21st century Mr. 1987.___<br/>
+<br/>
+Because ___50% of everything is below average, and the bar isn't set that high, I'm constantly mad at everything because I'm above average and everything else should be too.___<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://sanrio.com/">Foo Fighter</a> · 3:11am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000640" style="margin-top: 2em;">
+	I like your website alot.<br/>
+<br/>
+You sound pretty smart.<br/>
+<br/>
+I wish I lived in France. I'd dirnk wine all the time. (Hey! that rimes! ;-)<br/>
+<br/>
+C-ya l8tr<br/>
+<br/>
+Did I answer your assertion?<br/>
+<small>— Douglas J. Woods · 3:17am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000641" style="margin-top: 2em;">
+	People who put in the url for their web site (like <a href="#000639">Foo Fighters</a> url http://sanrio.com/) should take care to put the right url in or make sure their site is up and runnin' because if they don't, they come of looking like pissy little piss ants with nothing worth reading.<br/>
+<br/>
+<i> WHAT, who said that'</i>? <a href="https://web.archive.org/web/20021010/http://www.sanrio.com/">::</a><br/>
+<small>— Poo Packer · 3:21am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000642" style="margin-top: 2em;">
+	People who include hilarious little witty nuggets in their meta tags should be required by law to include a brief tutorial on their main page instructing newbies on methods and techniques employed to view source.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://finleydataservices.com/weblog/">Stan</a> · 3:48am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000643" style="margin-top: 2em;">
+	people who are golden-boy morons like Bush should realize the limits of their pea-brains, and should resign immediately for leading our world closer to war and separateness, because the rest of us are frigging sick of his war drama.<br/>
+<small>— terri · 4:56am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000644" style="margin-top: 2em;">
+	People who consider self-flagellation both a political stance and an homage to a deity should wear a fucking sweater because the rest of us enjoy our dollar-store romance.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.muc.muohio.edu/~Muraii/">Muraii</a> · 5:03am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000645" style="margin-top: 2em;">
+	People who practice dentristy while wearing cheap toupees should be more considerate of their patients, because it is difficult not to laugh.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://daringfireball.net">John Gruber</a> · 5:28am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000646" style="margin-top: 2em;">
+	People who enable comments on their website should reconsider such an action because most people are beyond help.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.spoonfed.net">sjc</a> · 6:04am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000647" style="margin-top: 2em;">
+	people who <i>love people</i> should <i>be considered the luckiest people</i>, because <i>loving half-human half-animal creatures is just plain wrong, any way you slice it.  Really.</i><br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.marcnorth.com">marc</a> · 6:31am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000648" style="margin-top: 2em;">
+	People who bother scrolling through 43+ comments in order to extol their own witticisms should get a fucking life, because this is exactly why George W. Bush is president.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.webinetics.com">Dr. Matt</a> · 6:58am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000649" style="margin-top: 2em;">
+	Please delete comment #44. Heh. Failing that, please kill me.<br/>
+<small>— Dr. Matt · 7:01am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000650" style="margin-top: 2em;">
+	People who can bake nummy cookies should bring some over to my house, because, damn, if I can't find any love maybe a little bit of sweet homemade goodness will work just as well.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://wickedtangent.com">des</a> · 7:20am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000651" style="margin-top: 2em;">
+	people who support GW should die because the world will be a better place without them.<br/>
+<small>— nat · 7:38am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000652" style="margin-top: 2em;">
+<i>People who need people</i> (should be happy because they) <i>are the luckiest people in the world.</i><br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.timeistight.com">Arthur Jennings</a> · 7:39am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000653" style="margin-top: 2em;">
+	People who aren't good should be good because it would be good - goodness!<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.wodarczak.net/klimbim/">Erwin</a> · 7:42am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000654" style="margin-top: 2em;">
+	people who piss me off should run a long way, because I am not nice when I am pissed off.<br/>
+<br/>
+So when is the world going to see this amazing Textpattern? <br/>
+<br/>
+My name at George, and I have no intention of stepping off.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://pixelkitty.net">stupid bint</a> · 7:44am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000655" style="margin-top: 2em;">
+	people who have a few dollars to spare should give them to me because if they don't either i'll stab them or they'll go to hell and burn for all eternity.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://theblivit.net/blog/">nick</a> · 7:46am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000656" style="margin-top: 2em;">
+	People who are killing time on the net when they are <i>supposed to be working</i> should be made to stay back after work, because it's <i>exactly</i> this kind of slacker mentality that is bringing down this great country of... ours... yours...someone's...<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://grumpygirl.blogspot.com">mcb</a> · 8:47am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000657" style="margin-top: 2em;">
+	People who manage to figure out how to re-code their blog so they can add messages should tell me how because I would love to be able to incorporate it onto my emirate blog.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.desertdame.blogspot.com">Andrea</a> · 8:54am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000658" style="margin-top: 2em;">
+	People who smoke pot should not sit next to me on the train in the morning, because it makes me high and I get absolutely no work done.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.mark.ac/">Mark Howells</a> · 9:28am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000659" style="margin-top: 2em;">
+	People who get all excited and agitated about a typo in a piece of stationary which is in draft form, long before it is ready for print, and considering they wouldn't know how to draw a fecking square and only know a Mac as article of clothing, yet become a fecking design guru when their input has not been asked for should go away and ride themselves because I assume part of the problem they have is that nobody else will, all of which has led me to a condition where for the sake of a drink I would go to the opening of an envelope.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.networkseurope.net">Sean</a> · 9:36am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000660" style="margin-top: 2em;">
+	People who berate the author in his comments section should stop bitching about free entertainment and go work on their own website, but they won't because they lack the talent necessary to come up with content all the time.<br/>
+<small>— some stooge for the man. · 10:02am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000661" style="margin-top: 2em;">
+	People who like someone<br/>
+should tell that person so<br/>
+because suddenly it's too late<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://hem.passagen.se/jorun">Jorun</a> · 10:03am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000662" style="margin-top: 2em;">
+	People who build dams should throw themselves against concrete walls during sex because they might then empathise with salmon.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.typographer.com">David</a> · 10:44am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000663" style="margin-top: 2em;">
+	People who play air guitar should avoid using the whammy bar, because your guitar will keep going out of tune.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.iliveonyourvisits.com">wilsond</a> · 10:49am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000664" style="margin-top: 2em;">
+<i>People who</i> work in monstrously hierarchical companies and make the lives of their contractors living hells <i>should</i> continue working in said terror-sweat reeking cubical farms <i>because</i> that's exactly what they deserve.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.boogiechurch.com">Mb.</a> · 11:09am, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000665" style="margin-top: 2em;">
+	people who know Amber Klein should tell her to get in touch<br/>
+because i won't make Malaga<br/>
+right now. that's the sad truth.<br/>
+<small>— kobus · 1:22pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000666" style="margin-top: 2em;">
+	People who fawn over and Masturbate to the idea of living the ideal Ayn Rand inspired life should eat a Sack of my Shit because, while they think the <i>Atlas Shrugged</i> is the essence of creativity shunned, it's just a Worthless Fucking Novel that every single third year architectural students falls in love with, and thinks they're the only one who really Gets it.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://meetmyattorney.com">Hopper</a> · 2:40pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000667" style="margin-top: 2em;">
+	People who try new features (such as this very discussion thing) on their site and then go off to bed without noticing that every single message on the front page had the question posted underneath it should rethink their readiness.<br/>
+<small>— <a href="../index.html">Dean</a> · 2:49pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000668" style="margin-top: 2em;">
+	like dogs... should find Oliver charming... the cats have already won.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.dynagirl.com">Miriam</a> · 2:53pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000669" style="margin-top: 2em;">
+	People who criticise should experiment with gentleness, because it's hard to be perfect when your just bumbling along trying out life.<br/>
+<small>— Ingi · 2:55pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000670" style="margin-top: 2em;">
+	People who get <i>Atlas Shrugged</i> mixed up with <i>The Fountainhead</i> should be forced to re-read them because one is,  in fact, much worse than the other.<br/>
+<br/>
+N.B. However, they both suck ass in copious quantities.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.brokenvoice.org/">Jackie McGhee</a> · 3:05pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000671" style="margin-top: 2em;">
+	People who add a comments engine to their homebrew CMS should also allow tags like &lt;sup&gt; because then we can have more fun.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.brokenvoice.org/">Jackie McGhee</a> · 3:07pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000672" style="margin-top: 2em;">
+	Why does textism need comments? Isn't it a somewhat egocentric way of life to have people step out of the ether and toss out commentary regarding your most idle and basically uninteresting thoughts?<br/>
+<small>— Rob · 3:08pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000673" style="margin-top: 2em;">
+	People who fart in public should not, because they are the only ones who will appreciate it.<br/>
+<small>— A fried · 3:12pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000674" style="margin-top: 2em;">
+	&lt;sup&gt;'s on!<br/>
+<small>— <a href="../index.html">Dean</a> · 3:13pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000675" style="margin-top: 2em;">
+	People who refuse to use directional signals should be publicly flogged, tarred and feathered , because they're assholes, that's why.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.sporky.net">matt</a> · 3:35pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000676" style="margin-top: 2em;">
+	It's amazing how many morons crawl out of the woodwork when popular sites ask for feedback. I am of course excluding myself from this sweeping statement....ahem. Good work Dean, great site. Oh, here are a few characters that might cause problems: "`@#"" '' ,// /. ¬*<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.paulmay.org">Paul May</a> · 3:36pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000677" style="margin-top: 2em;">
+	People who respond so quickly to a request for a feature<sup>[1]</sup> should be give some kind of chocolate treat because chocolate is delightful.<br/>
+<br/>
+<sup>[1]</sup> See above.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.brokenvoice.org/">Jackie McGhee</a> · 3:39pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000678" style="margin-top: 2em;">
+	People who post to comment forms should read the instructions, because Dean said so.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://notagain.com">Paul MAy</a> · 3:40pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000679" style="margin-top: 2em;">
+	People who have nothing better to do with their time than waste it browsing sites the purport to dislike, and the associated comments, and then to cast aspersions on the quality of both the site and the comments, should die cruelly because they're hogging all the Evil [tm] and the rest of us want some, too.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.muc.muohio.edu/~Muraii/">Muraii</a> · 3:46pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000680" style="margin-top: 2em;">
+	People who pick their noses in private should be left alone because we all do it.<br/>
+<br/>
+You know you do!<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.t1zone.net/grubi/">grubi</a> · 3:52pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000681" style="margin-top: 2em;">
+	People who expect the world to revolve around their own agendas should wake up and smell the cold coffee, because their boat has sailed, their cell phone is broken, their office is locked, and I threw away the key.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.everomp.com/">Blake</a> · 4:15pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000682" style="margin-top: 2em;">
+	People who say 'be nice' should write a 1000 word dissertation with a stubby piece of chalk on a green chalkboard on exactly WHY one must be nice before saying 'be nice' because maybe their subsequent hand cramps and overall itchiness from the scrape-scrape on chalkboard would cause them to shut the fuck up.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.willdateforfood.com">catherine</a> · 4:23pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000683" style="margin-top: 2em;">
+	people who are bad spelllers shood be draged into the street and shot.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://snowsuit.net">snowsuit</a> · 4:33pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000684" style="margin-top: 2em;">
+	people who are madly in love with each other should not use other people's websites as a vehicle for their mutual obsession because one day, we, and everything around us, will be a flaming ball of fire.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.monalisa.blogspot.com">monalisa</a> · 4:46pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000685" style="margin-top: 2em;">
+	People who get self-righteous, testy, or hostile in blog comment forms should calm down, because life is too short to raise your blood pressure about the content of some idiot's blog.<br/>
+<br/>
+(This does not apply to me, of course.)<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://blab-o-rama.home.att.net/">Beerzie</a> · 4:50pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000686" style="margin-top: 2em;">
+	People who <i>play air guitar privately</i> should <i>not admit it publicly</i>, because <i>they're sure to regret the admission eventually</i>.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.foldedspace.org">J.D.</a> · 5:02pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000687" style="margin-top: 2em;">
+	People take this shit <i>so</i> seriously. It's amazing who will post a three sentence manifestio given the chance.  These fuckers should be shackled.<br/>
+<small>— Wanda · 5:18pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000688" style="margin-top: 2em;">
+	Hey Bryan!  Look at me!  I'm on Textism! :-p<br/>
+<small>— Don · 5:19pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000689" style="margin-top: 2em;">
+	People who make moaning, grunting noises every 45 seconds in a poor attempt to clear their throats should lift their fat asses out of their chairs and go get a fucking glass of water, because I’m in the next cubicle and I’d like to read my morning Web sites in peace, dammit.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://losetheplot.org/">Dave</a> · 5:26pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000690" style="margin-top: 2em;">
+	People who have nothing better to do should stop by our live phtooshop tennis match today because James Baker of the <a href="https://web.archive.org/web/20021010/http://www.wddg.com">WDDG</a> is playing Darth Vader to James Hutchinson of <a href="https://web.archive.org/web/20021010/http://www.timehead.com">Timehead's</a> Luke Skywalker.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.coudal.com">coudal</a> · 5:45pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000691" style="margin-top: 2em;">
+	People who can  should do, because I won't.<br/>
+<small>— SO · 5:49pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000692" style="margin-top: 2em;">
+	People who would like to make me happy should send me money and material goods, because I am cheap and lazy.<br/>
+<small>— TS · 5:58pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000693" style="margin-top: 2em;">
+	People who think that people who are madly in love with each other should not use other people's websites as a vehicle for their mutual obsession because one day we and everything around us will be a flaming ball of fire are wrong because nothing is as yet a flaming ball of anything and anyway I love you missy and I don't care who does the math and besides I'm certain that Dean of all people would never care, he'd laugh and think, Cool, looks like it working.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://oblivio.com">Michael</a> · 5:59pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000694" style="margin-top: 2em;">
+	Peole who visit Y!H! should not troll, because I will thump them, and thump them good.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.vestige.org">Fish Sauce</a> · 6:04pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000695" style="margin-top: 2em;">
+	People who can should see if they really can can, because what else can they can?<br/>
+<small>— Wil · 6:21pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000696" style="margin-top: 2em;">
+	People who run Textism should check textism.com in Omniweb because I think there's a problem.<br/>
+Seriously, in IE 5 in OSX, everything is fine, but in OmniWeb, which is a nice browser, your whole design is on the left instead of center.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://brunmarde.com">dale.</a> · 6:23pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000697" style="margin-top: 2em;">
+	People who fall should get up, because otherwise they'll get all dirty.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.kadmium.net/kadmium/">mccreath</a> · 6:29pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000698" style="margin-top: 2em;">
+	Re: <a href="https://web.archive.org/web/20021010/http://www.textism.com/discuss/?id=604">92</a>.  People who run Textism are aware of rendering problems in Omniweb, but are unwilling to hack around them until Omniweb becomes a standards-compliant browser, by which time the rendering problems should disappear, because. <br/>
+<br/>
+Try Chimera: I like Chimera.<br/>
+<small>— <a href="../index.html">Dean</a> · 6:39pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000699" style="margin-top: 2em;">
+	People who have a problem with windmills in their oceanic front yards should get over themselves because windmills are pretty and its better than looking out at an oil-drilling rig.<br/>
+<small>— Kim · 6:42pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000700" style="margin-top: 2em;">
+	People are strange when you're a stranger faces get ugly when you're alone.<br/>
+<br/>
+When you're strange.<br/>
+<small>— ollie · 6:49pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000701" style="margin-top: 2em;">
+	People who include a "preview" button should test it to make sure it doesn't shitcan a visiting guest's post because that can be a little frustrating. <br/>
+<br/>
+<br/>
+(GYAWH~! MOTHERFUCKER! GYAHW~!@FAAAWWWK!)<br/>
+<small>— Ollie · 6:50pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000702" style="margin-top: 2em;">
+<sup>People who don't know what a "sup" tag does should probably ask Dean but on second thought we'll just test is here because he's a busy guy and doesn't answer his email anyway.</sup><br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://finleydataservices.com/weblog/">Stan</a> · 6:53pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000703" style="margin-top: 2em;">
+	People who should often do not, just because.<br/>
+<small>— Alex · 7:01pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000704" style="margin-top: 2em;">
+	people who live in stone houses should not throw glass, because they may get nasty cuts.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.semaphoria.com/james">semaphoria</a> · 7:03pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000705" style="margin-top: 2em;">
+	people who eat should poo, because constipation is horrid.<br/>
+<small>— David · 7:09pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000706" style="margin-top: 2em;">
+	people who don't know what <sup> sup is for should try it </sup><br/>
+<small>— david · 7:19pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000707" style="margin-top: 2em;">
+	oh, right. As in superscript. Gotcha.<br/>
+<small>— david · 7:19pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000708" style="margin-top: 2em;">
+	People who are the 102nd commenter should get a nice bottle of some that there copious and tasty-looking wine, because they thought to beeseech the Grand Textocrat, and also because they switched to Chimera just now; and also they should say please.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.equatorial.tv/blogger/indextest.html">bootsy</a> · 7:21pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000709" style="margin-top: 2em;">
+	Damn!<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.equatorial.tv">bootsy</a> · 7:22pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000710" style="margin-top: 2em;">
+	People who ask their users to fill out form fields should ensure that the tabbing order isn't completely fucked-up, because a fucked-up tabbing order makes users want to viciously murder authors to death.<br/>
+<br/>
+Also, for some reason in Win/IE5.0 I got a few screens of white space between your logo and the content. Works fine in all my other browsers, fucked-up tabbing order excepted.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.teop.org/">Kev</a> · 7:58pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000711" style="margin-top: 2em;">
+	People who voted for Bush in the U.S. should feel pretty bad because he sucks.<br/>
+<small>— Emily · 7:59pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000719" style="margin-top: 2em;">
+	people who *ack* should *grrkkk* when *homina-homina-homina*.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.socialdeficit.com">jim in ohio</a> · 8:31pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000720" style="margin-top: 2em;">
+	Gak. Permalinks fixed, tab order fixed, posting works, no more popup windows (cursed accessibility tyrants), still ironing, what fun.<br/>
+<br/>
+Anyone know of browser-specific problems storing PHP arrays in cookie form?<br/>
+<small>— <a href="../index.html">Dean</a> · 8:38pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000721" style="margin-top: 2em;">
+	People who save should give because they will be spent.<br/>
+<small>— Zoe · 8:56pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000722" style="margin-top: 2em;">
+	People who write blogs should use Movabletype because all this stuff is taken care of.  Or at least release their hand-rolled CMS system as open source and let the world community of geeks add copious skins and useless bloat, but the ones who used it could feel elite over the Movabletype and Blogger hordes.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.burkeandwells.com">Gary</a> · 9:04pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000723" style="margin-top: 2em;">
+	People who get laid should masturbate, because I'm lonely.<br/>
+<br/>
+Wait, what was the question?<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.sanskhronos.com">Bryan</a> · 10:04pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000724" style="margin-top: 2em;">
+	People who boast of solving php submission on reload problem should post the solution so that other php hacks can read, implement and air guitar. Pretty please.<br/>
+<small>— Jeff · 10:46pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000725" style="margin-top: 2em;">
+	People who get pounded royally by a pack of high-school football jocks should be meek but happy because the kingdom of heaven is theirs (according to Jesus).<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.follicle.net">farthest</a> · 11:23pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000726" style="margin-top: 2em;">
+	People who eat soup should use a spoon because it is a liquid.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.chriscorrigan.com/parkinglot">Chris</a> · 11:30pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000727" style="margin-top: 2em;">
+	People who shut-up should be heard because they are speaking their mind.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.NickBOnline.com">Web Aficionado</a> · 11:32pm, 11 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000728" style="margin-top: 2em;">
+	People who dont want me to attack Iraq should go to hell, because they are all pinko commie bastards.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.whitehouse.gov">W</a> · 12:35am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000729" style="margin-top: 2em;">
+	People who don't know me, like everyone here for example, should be sending me lots of goodies right now, because that would be the decent thing to do.<br/>
+<small>— beowulf · 12:40am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000730" style="margin-top: 2em;">
+	People who are German* should not wear shorts, cos otherwise they'll look like morons.<br/>
+<br/>
+(*German or not, you'll still look like a moron.)<br/>
+<small>— The sporked Romanian · 12:45am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000731" style="margin-top: 2em;">
+<i>People who</i> know me <i>should</i> make me get the fuck outside and off the fucking Macintosh when I get home from using a fucking Macintosh at work all day, <i>because</i> these people should realize spending 14 inches from a screen for 15 hours a day is a life I'm fucking tired of.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.sizefactory.com">dmr</a> · 1:49am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000732" style="margin-top: 2em;">
+	People who "front" should "step off" because they're "wack." Know what I'm sayin?<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://melanzine.org">flowb33</a> · 2:26am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000733" style="margin-top: 2em;">
+	People who <i>try to escalate drama for no good reason</i> should <i>grow the fuck up</i> because <i>most people have better things to do with their time</i>.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.io.com/persist1/">Ben</a> · 5:40am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000734" style="margin-top: 2em;">
+	people who post to textism should avoid making jokes<sup>1</sup> about the &lt;sup&gt; tag, because few of said jokes are actually funny.<br/>
+<br/>
+<sup>1</sup>'sup, man? wha's the dealie-o?<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.chatterwaul.com">ari</a> · 6:03am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000735" style="margin-top: 2em;">
+	People who wait until this late in the game to add to this now rather lengthy list of postings should really not bother - especially given that it is Friday evening and all, and they must have something, anything better to do - because undoubtedly all of the truly witty, most of the half-witty, and at least some of the Conway Twitty remarks have already be made.<br/>
+<small>— Woody · 7:15am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000736" style="margin-top: 2em;">
+	i can't believe, (well, I can) how many entries are on here<br/>
+<br/>
+i have an aversion to the word should because i am a recovering cathlolic<br/>
+<br/>
+but i think you should email me<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://n/a">Johanne</a> · 8:06am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000737" style="margin-top: 2em;">
+	Dean! Only Jesus saves!<br/>
+<small>— John Lewis · 9:55am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000738" style="margin-top: 2em;">
+	Looking good. Dean, your markup is an inspiration.<br/>
+<br/>
+Really.<br/>
+<small>— mangoduck · 11:31am, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000739" style="margin-top: 2em;">
+	People who post pretty pictures should do more of that, because it is good entertainment at the right price.<br/>
+<small>— Claudio · 4:09pm, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000740" style="margin-top: 2em;">
+	People who blog should reuse or extend existing (commenting) code, because this will save them endless frustration. ;-)<br/>
+<small>— nils · 6:44pm, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000741" style="margin-top: 2em;">
+<i>People who <a>subvert Web comment forms</a> should feel all warm and fuzzy inside because a doing so is rather amusing for about three seconds.</i><br/>
+<i>People who can’t see this should go get Mozilla or some other real browser.<br/>
+</i><br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.metawidget.net">metawidget</a> · 8:42pm, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000742" style="margin-top: 2em;">
+<a>tee hee hee!</a><br/>
+<small>— J · 9:17pm, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000743" style="margin-top: 2em;">
+	People who need people are the luckiest people in the world because, people.<br/>
+<small>— Can. · 9:28pm, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000744" style="margin-top: 2em;">
+	People who play with code should experiment because that's how we learn.<br/>
+<br/>
+Let's see if the following 'flies'.  Fingers crossed everyone...<br/>
+<a href="../index.html" title="click to go home"> </a> <br/>
+<br/>
+<br/>
+Nope....the <a> tag didn't work.   Oh well.<br/>
+<small>— Ray · 9:37pm, 12 October · <a href="../article/604.html">∞</a></small></a></li>
+<li id="c000745" style="margin-top: 2em;">
+	People who <a>plug their pathetic websites <i>www.wordiness.com</i></a> should find somewhere else to blow their horns...<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.wordiness.com">Jake</a> · 10:40pm, 12 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000746" style="margin-top: 2em;">
+	People who use regexp to zap tag level css, etc.<br/>
+<small>— Captain Sensible · 12:28am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000747" style="margin-top: 2em;">
+	People who <a href="https://web.archive.org/web/20021010/http://www.fbi.gov/mostwant/topten/fugitives/laden.htm">were knocked off the top ten most wanted by binladen</a> should <i>resonate</i>, because <sup>they are really nearer the top of the line</sup>.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.donkeyontheedge.com">dug</a> · 1:22am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000748" style="margin-top: 2em;">
+	People who have well over one hundred comments and counting should maybe not have a comments features, because it's just wearing out my scroll finger.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://render.diaryland.com">Boz</a> · 1:26am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000749" style="margin-top: 2em;">
+	People who tell really bad jokes should continue because ruined anticipation followed forced laughter is funny.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.selfishbastard.blogspot.com">flashgordon</a> · 1:36am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000750" style="margin-top: 2em;">
+	Soft, creamy mints in real milk chocolate...<br/>
+<small>— W.M. Coughlan · 2:45am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000751" style="margin-top: 2em;">
+	The previous obnoxiousness <i>isn’t working anymore</i>.  It was fun while it lasted.  It was a good torture test for the system -- or were we just <i>manually rejigged</i>?  I think we’ve been punished by wiping our <a href="https://web.archive.org/web/20021010/http://www.metawidget.net">anchors</a> excised as well...<br/>
+<br/>
+P.S.: People who stray from other people’s graphic design should expect to be fixed in some way because they probably would too if the situation was reversed.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.metawidget.net">metawidget</a> · 5:43am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000752" style="margin-top: 2em;">
+	Nope... automated.  Hats off, Dean, for fending off us troublemakers.  I’ll just go back to watching the <i>Daily Oliver</i> and using italic tags for their intended purpose now.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.metawidget.net">metawidget</a> · 6:13am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000753" style="margin-top: 2em;">
+	People who have nothing better to do than post this kind of banter should use the time for something more constructive, like finding a cure for cancer or building things out of popsicle sticks, because by now we'd all be disease-free and living in wooden cathedrals the size of Mount Everest.<br/>
+<br/>
+In other news, [points] that kettle is sooo <i>black</i> I tell ya!<br/>
+<small>—  · 6:55am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000754" style="margin-top: 2em;">
+	Suggestion, maybe an unobtrusive "remember me" option so the above doesn't happen again to those of us who are used to such a thing? That would be yummy.<br/>
+<small>— mangoduck · 6:58am, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000760" style="margin-top: 2em;">
+	People who helicopter pad should entry point because zoot suit.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://finishhim.blogspot.com/">hot soup girl</a> · 4:33pm, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000761" style="margin-top: 2em;">
+	People who pride themselves on their own high seriousness should play with babies because babies know what's really important.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.homepages.dsu.edu/weinsted">dan</a> · 5:08pm, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000762" style="margin-top: 2em;">
+	People who fix previously broken posts, and change &lt;name&gt; tags to boot, should know they will make hapless subsequent posts look silly. <br/>
+<br/>
+And, no, I'm afraid I'm just not going to tell you why. Because I'm lazy. Aren't we all?<br/>
+<small>— mattagen · 6:49pm, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000763" style="margin-top: 2em;">
+	People who imagine that there are better things to do on a bleak October Sunday (what with the sky  giving off real Department of Motor Vehicles-waiting-room quality light and a soggy breeze imparting a sort of malicious chill) than adding the 146th comment to this string, should rethink their reflexive use of the <i>you really should get out more</i> trope, because there are, in fact, days when precisely this kind of late-to-the-party, rooting-around-for-the-last-beer sort of lame participation is really a quite sensible means of struggling through an oppressive patch of midday.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.wombatfile.com">BT</a> · 7:04pm, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000764" style="margin-top: 2em;">
+	People who think they can judge what number their comment will be assigned should feel foolish, because they are fools.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.wombatfile.com">BT</a> · 7:06pm, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000765" style="margin-top: 2em;">
+	Can we have more tags allowed?  I want to use the Q tag.  And DFN.  And SAMP.  I need to get out more.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://diveintomark.org/">Mark</a> · 9:33pm, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000766" style="margin-top: 2em;">
+	People who can forget should drink, because that's what it's for.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.mckechnie.net">mike</a> · 11:34pm, 13 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000767" style="margin-top: 2em;">
+	FALLACY:<br/>
+<br/>
+People who are not Socrates should change their names to Socrates, because Socrates is all people.<br/>
+<br/>
+PHALLUSY:<br/>
+<br/>
+People who blow Socrates should change their names to Alcibiades, because they should be so lucky.<br/>
+<small>— John H · 1:50am, 14 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000768" style="margin-top: 2em;">
+	People who are not rolling stones, should not gather moss, because...where would they put it?<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://existentialmoo.com/moo">moo</a> · 6:47am, 14 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000769" style="margin-top: 2em;">
+	Write publishing engines should release them to the world, already forgoodnessakes, because I've  been trying to roll my own and don't have the time to.<br/>
+<br/>
+(hint hint)<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.katzke.net/blog">Karl</a> · 8:33am, 14 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000770" style="margin-top: 2em;">
+	People who open cans of worms like this should really lock them down once the reply number passes Ridiculous and starts edging into Insane.<br/>
+<br/>
+(They should also allow em and strong tags. Lord, give me some semantics!)<br/>
+<small>— Brandon · 10:33am, 14 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000771" style="margin-top: 2em;">
+	...who see the chance to post comments anywhere should resist, because someone will have said something more worthwhile already.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.trampompoline.co.uk">tramp</a> · 2:49pm, 14 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000772" style="margin-top: 2em;">
+	People who write stories from Ovid should learn enough Latin to read it in the original, because translations aren't good enough.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.dm.net/~lnh/">Larry Hammer</a> · 5:19pm, 14 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000773" style="margin-top: 2em;">
+	People who NOT KNOW ENGLISH should NOT WRITE WITH ENGLISH, because DONT KNOW ENGLISH.<br/>
+<small>— Que? · 7:21pm, 14 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000774" style="margin-top: 2em;">
+	People who remember should be ignored, because the past offers no purchase on the future.<br/>
+<small>— Reginald · 8:10pm, 14 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000775" style="margin-top: 2em;">
+	…have sex …call me …I want sex.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.down10.com">Jesse</a> · 4:37am, 15 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000776" style="margin-top: 2em;">
+	People who read Textism should get out of the closet and admit they're fanboys, because I don't want to be the first one to do it.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://echo.ashpool.org/">Johan</a> · 2:46pm, 15 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000777" style="margin-top: 2em;">
+	people who consider themselves witty should not post to Dean's page, because they will be crushed under the literary onslaught that is Textism.  If one considered Textism.com to be a literary onslaught, of course.<br/>
+<small>— chad chabot · 4:48pm, 15 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000778" style="margin-top: 2em;">
+	bathe smell me I am God<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.clownpenisfarts.com">pig monkey</a> · 9:48pm, 15 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000779" style="margin-top: 2em;">
+	people who are stupid should be culled, because it would improve the gene pool and save the nerves of the rest of us.<br/>
+<small>— Sam · 7:29am, 16 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000780" style="margin-top: 2em;">
+	barf.<br/>
+not cover it up with a (clean) towel.<br/>
+that is just putrid.<br/>
+<small>— Erin · 6:17pm, 16 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000781" style="margin-top: 2em;">
+	What the hell are Mad Libs?<br/>
+<small>— <a href="../index.html">Dean</a> · 7:43pm, 16 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000782" style="margin-top: 2em;">
+	Life is a Mad Lib.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.clownpenisfarts.com">pig monkey</a> · 4:26am, 17 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000783" style="margin-top: 2em;">
+	People who fly too close to the sun should wear flame retardant pajamas because otherwise they may suffer the fate of Icarus.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://jack.rusher.com">jack</a> · 7:25pm, 17 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000784" style="margin-top: 2em;">
+	People who look for answers should give up because there aren't any.<br/>
+<small>— Stuart · 11:40pm, 17 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000785" style="margin-top: 2em;">
+	Seriously, what the hell are Mad Libs?<br/>
+<small>— <a href="../index.html">Dean</a> · 12:46am, 18 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000786" style="margin-top: 2em;">
+	People who try to stand on the shoulders of others for the sake of their own glory should have their shoelaces tied together and vicious dogs released on them because everyone needs to be taught a lesson now and again.<br/>
+<small>— Hardy Har · 1:01am, 18 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000787" style="margin-top: 2em;">
+	"People who ___ should ___, because ___." is a Mad Lib. It's a word game where the player, or players, insert words into sentences.  Except, the player(s) don't know the sentence; they're asked only to provide a noun, verb, phrase, wicket, etc.<br/>
+<small>— <a href="https://web.archive.org/web/20021010/http://www.clownpenisfarts.com">pig monkey</a> · 6:10am, 18 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000788" style="margin-top: 2em;">
+	Comment #144 is a great example of what a mad lib might produce, that is if your sentence had specifically required three nouns.<br/>
+<small>— mangoduck · 12:58pm, 19 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000789" style="margin-top: 2em;">
+	People who annoy me should just go on with their lives because odds are good they are not really doing anything wrong and my being irked is a product of my own nastiness, and if they miss those odds and really are annoying well, what are they odds they’re going to change?<br/>
+<small>— Gert · 5:34pm, 19 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000790" style="margin-top: 2em;">
+	People who look into a hole in a tree containing a wild bee's nest should not be surprised when the bees, because they feel threatened, sting said people on their ear.<br/>
+<small>— Andy · 11:38pm, 20 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000791" style="margin-top: 2em;">
+	blog, worship onan, they love desparately.<br/>
+<small>— Lothario · 10:19pm, 21 October · <a href="../article/604.html">∞</a></small></li>
+<li id="c000792" style="margin-top: 2em;">
+	People who let their dogs shit on the sidewalk should be forced to pick it up with their bare hands because it makes the rest of us looks bad. And we're not.  <br/>
+(and I don't care if I'm #176 and more than a week after the original postings because I have a life that doesn't involved hours with my Mac. Who remembers fresh air?)<br/>
+<small>— liisa · 6:16pm, 22 October · <a href="../article/604.html">∞</a></small></li>
+</ol></section></article>
+<hr class="rule">
+<p class="nav"><a href="../article/603.html">&#8592; Hymnal</a> | <a href="../index.html?top=a604">Home</a> | <a href="../article/605.html">Autumnal &#8594;</a></p>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../archive.html">All posts</a> &middot; <a href="../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../";</script>
+<script src="../sidebars.js"></script>
+</body>
+</html>

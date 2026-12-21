@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-era="now-expensive" data-theme="now-expensive" data-today>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: search</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Search">
+<meta property="og:url" content="https://textism.org/search">
+<meta property="og:description" content="Search the posts of Dean Allen’s Textism and Cardigan Industries.">
+<meta property="og:image" content="https://textism.org/img/card-pear.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="themes.css">
+<link rel="icon" href="img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="feed">
+<script src="theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="index.html"><span>Textism</span></a>
+<div id="main">
+<h1>Search</h1>
+<form onsubmit="return false"><input class="search-box" id="q" type="search" aria-label="Search the archive" autofocus></form>
+<p id="count"></p><ul class="archive-list" id="results"></ul>
+<script src="search-index.js"></script>
+<script>
+(function () {
+  var q = document.getElementById("q"), out = document.getElementById("results"), count = document.getElementById("count");
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function run() {
+    var t = q.value.trim().toLowerCase();
+    if (t.length < 2) { out.innerHTML = ""; count.textContent = ""; return; }
+    var hits = window.TEXTISM_INDEX.filter(function (p) { return p[1].toLowerCase().indexOf(t) >= 0 || p[3].toLowerCase().indexOf(t) >= 0; });
+    count.textContent = hits.length + (hits.length === 1 ? " post" : " posts");
+    out.innerHTML = hits.slice(0, 200).map(function (p) {
+      var i = p[3].toLowerCase().indexOf(t), bit = i < 0 ? "" : p[3].slice(Math.max(0, i - 60), i + t.length + 60);
+      return '<li><time datetime="' + p[2] + '">' + p[2] + '</time> <a href="' + p[0] + '">' + esc(p[1]) + "</a><br><small>" + esc(bit) + "</small></li>";
+    }).join("");
+  }
+  q.addEventListener("input", run);
+  var m = /[?&]q=([^&]*)/.exec(location.search);
+  if (m) { q.value = decodeURIComponent(m[1]); run(); }
+})();
+</script>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="archive.html">All posts</a> &middot; <a href="about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="";</script>
+<script src="sidebars.js"></script>
+</body>
+</html>

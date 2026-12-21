@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-era="on-message" data-theme="on-message" data-table data-quirks data-day="2001-08-16">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Textism">
+<meta property="og:url" content="https://textism.org/resources/2">
+<meta property="og:description" content="Using Grep to Find Caps :: MARCH 7 BBEdit on the Macintosh provides excellent support for Grep searching, but for the time being I’ll focus on Word, given its de facto ubiquity as a text editor on…">
+<meta property="og:image" content="https://textism.org/img/card-on-message.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../themes.css">
+<link rel="icon" href="../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../feed">
+<script src="../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../index.html"><span>Textism</span></a>
+<div id="main">
+<p><span class="title">Using Grep to Find Caps</span>  <a href="../article/2.html" title="Permanent Link">::</a>  <span class="caps">MARCH 7</span></p>
+<p><a href="https://web.archive.org/web/20010816/http://www.barebones.com" title="BareBones Software">BBEdit</a> on the Macintosh provides excellent support for Grep searching, but for the time being I’ll focus on Word, given its de facto ubiquity as a text editor on both Windows and Mac.</p><p>Now, being the droll, sophisticated urbanite you are, you’re aware that abbreviations and acronyms appearing within bodies of text, such as NAFTA and RCMP are ANNOYING and DISRUPTIVE, robbing your droll, sophisticated ass of a pleasant reading experience. The solution is to set these in small caps, whereupon <span class="caps">RCMP</span> and <span class="caps">NAFTA</span> become far more <span class="caps">AGREEABLE</span> and less <span class="caps">IRKSOME</span>. Note that many designers think of small caps as a stylistic nicety, ignoring their practical contribution to the goal of an approachable, even body of text – a goal that predates the arrival of the plucky desktop publisher by several hundred years.</p><p>Let’s say, however, you have 80,000 words to deal with. Combing through for every required change to small caps is a huge task, not least because, heaven forfend, you’d have to read the damned thing.</p><p>Enter Grep, which in Word comes into play as “Use Wildcards.” This allows for the search of, among other things, ranges of characters, like A–Z, or a–z. Ideal for searching for strings of capital letters, which is the goal here. So, to find every instance of three or more <i>adjacent</i> capital letters, type this into the Find dialog, remembering to turn Use Wildcards on:</p><blockquote>[A-Z][A-Z][A-Z] </blockquote><p>Square brackets represent a single occurrence of the range they enclose: in this case A–Z and nothing else. This search string will take you directly to every string of capital letters that number three or more, at which point you can quickly take the steps to convert to small caps: select the whole range, convert to lowercase (in Word for Mac you can change case quickly by hitting command-option-c), then change to the ancillary small caps font. (Note that hitting the “Small Caps” button in the Format dialog is not the same thing at all, of which more later).</p><p>Next up: Pattern Matching Saves Lives. </p>
+<hr class="rule"/>
+</div>
+<aside id="side"><div class="own">
+<p> </p>
+<p> </p><p class="side"><span class="caps">RESOURCES</span></p>
+<p>Text Wrangling</p>
+<p class="res"><a href="../resources/9.html?at=2001-08-16" title="Using Applescripts with Tex-Edit Plus to produce well-formed markup">Scripted Writing for the Web</a></p>
+<p class="res"><a href="../resources/6.html" title="An Introduction to formatting text with style sheets">Intro to Style Sheets</a></p>
+<p class="res"><a href="../resources/4.html" title="Using grep to automate the rearrangement of text">Pattern Matching</a></p>
+<p class="res"><a href="../resources/2.html" title="Using grep to automate the formatting of small caps">Hunting Small Caps</a></p>
+<p>Design</p>
+<p class="res"><a href="../textfaces/index.html" title="20 faces">Twenty Faces</a></p>
+<p class="res"><a href="../writing/index.html" title="Handwritten text through the (western) ages">The Evolution of Writing</a></p>
+<p class="res"><a href="../resources/10.html" title="On the brutalization of letters">Distortion &amp; Feedback</a></p>
+<p class="res"><a href="../maunifesto.html?at=2001-08-16" title="Sometimes empty hype isn't harmless">The Annotated Maunifesto</a></p>
+<p class="res"><a href="../resources/8.html" title="Another repetitive rant, changes tack in the middle, unresolved, crappy really">Priority &amp; Compromise</a></p>
+<p class="res"><a href="../resources/7.html" title="Essay introducing typographic standards to the every-publisher">Typography for Writers</a></p>
+<p>Web</p>
+<p class="res"><a href="../resources/11.html" title="applescripts for google and dictionary.com lookups">Web Lookup Scripts</a></p>
+<p class="res"><a href="../resources/5.html?at=2001-08-16" title="Like the fiction of the 1980s, it's what isn't said that's more interesting than what is">Blocking Ads</a></p>
+<p> </p>
+</div></aside>
+<aside id="side2"><div class="own">
+
+</div></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../archive.html">All posts</a> &middot; <a href="../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../";</script>
+<script src="../sidebars.js"></script>
+</body>
+</html>

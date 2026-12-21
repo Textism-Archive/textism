@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-era="on-message" data-theme="on-message" data-table data-quirks data-day="2001-08-16">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Textism">
+<meta property="og:url" content="https://textism.org/resources/6">
+<meta property="og:description" content="Introduction to Style Sheets :: MARCH 10 Though the standards were established years ago, there’s been a lot of noise lately about CSS (Cascading Style Sheets), the powerful method for globally…">
+<meta property="og:image" content="https://textism.org/img/card-on-message.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../themes.css">
+<link rel="icon" href="../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../feed">
+<script src="../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../index.html"><span>Textism</span></a>
+<div id="main">
+<p><span class="title">Introduction to Style Sheets</span>  <a href="../resources/6.html" title="Permanent Link">::</a>  <span class="caps">MARCH 10</span></p>
+<p>Though the <a href="https://web.archive.org/web/20010816/http://www.w3.org/Style/" title="W3 style sheet reference page">standards</a> were established years ago, there’s been a lot of noise lately about <span class="caps">CSS</span> (Cascading Style Sheets), the powerful method for globally formatting text and objects in fourth-generation web browsers. Authoring tools and text editors now offer strong support for <span class="caps">CSS</span>, although the panoply of browsers and platforms and default settings on tens of millions of computers vary in ability when it comes to correctly interpreting <span class="caps">CSS</span> formatting, the source of much <a href="https://web.archive.org/web/20010816/http://www.webstandards.org" title="Consider the Web Standards Project">consternation</a>.</p><p>Word processors, as well as print-based page layout programs such as those from Quark and Adobe, have supported style sheets for years, yet a surprising number of designers, typesetters and desktop publishers haven’t bothered to learn the benefits of consistency and quick revision that style sheets offer.</p><p>I’ll address <span class="caps">CSS</span> and the web in another article; what follows is a brief introduction, with a few tips, to style sheets as a general idea whose contribution to the health and vitality of millions equals that of oxygen. Well… </p><p>The term comes from another time, when a designer’s skill meant an ability to read and instruct specialists far more than manipulate mouse and keyboard. A book designer, for example, would evaluate a manuscript on its length, its tone, its structure, its production budget, then draw up a style sheet to be handed off to a typesetter. The sheet indicated requirements for typefaces, font sizes, leading, word spacing, line length, size of the text block, and so on.</p><p>If style sheets were traditionally defined as a contained set of formatting instructions, in digital publishing terminology they are a contained set of formatting instructions invisibly <i>attached</i> to a defined quantity of text, which can range from a single character to an entire document. </p><p>Without style sheets, formatting and revising is daunting work. Text is selected, attributes are applied from a variety of menus and dialog boxes: font, size, colour, indentation, leading, whatever. If revisions are required down the line, let’s say all subheads need to go from small caps to italic, each subhead will have to be hunted down, its formatting manually changed. </p><p>With style sheets, formatting for subheads can be stored in one place. Once a style sheet is altered, every instance of text to which it has been attached is reformatted instantly: change the Subhead style sheet, <i>phwup,</i> all subheads are now italic. </p><p>In a text editor such as Word, and in page layout programs such as InDesign and Quark (version 4+), there are two kinds of style sheet: paragraph-based and character-based. Paragraph-based style sheets are a sort of invisible wrapper attached to text residing between two carriage returns, i.e., the first paragraph of a section, a block quotation, or a chapter title. Character-based style sheets are applied to a range of text within paragraphs, i.e., a word or phrase in italics or small caps, a string of numerals, anything requiring <i>local</i> formatting within two carriage returns.</p><p><b>Creating Style Sheets</b></p><p>Once again acknowledging the monopolistic ubiquity of Word as a text editor, I’ll refer to its commands, which in truth aren’t that different from other applications where style sheets come into use. Note that it is highly recommended to do as much blanket formatting with style sheets in a word processor than in a page layout program, wherein searching and replacing options are far fewer.</p><p>Word has a variety of style sheets already built in, ready to go. When using Word in Outline Mode, the markers of a paragraph’s position in the outline hierarchy (Heading 1, Heading 2, etc.), are style sheets. These correspond to the &lt;h1&gt;, &lt;h2&gt;, etc., hierarchy of heading tags used in <span class="caps">HTML</span>. Generally, however, it makes more sense to name your own style sheets. </p><p>The simplest way of creating a paragraph-based style sheet is to select some text (it doesn’t matter how close the formatting is to its intended form, you can easily change the style sheet you’re going to create later), then, in the Style input box on the formatting toolbar (at first all text is “Normal”), type a new name. Call it Bob. Whatever.</p><p>Through the Format -&gt; Style menu option, you can now do all sorts of things to this new sheet called Bob or Whatever. Change formatting, paragraph characteristics, assign a keyboard shortcut to quickly apply the style sheet, you name it. Now this style sheet can be applied to any paragraph of text in your document, and, once applied, will govern the paragraph’s formatting.</p><p>Creating a character-based style sheet is nearly as simple. Select some text, go to the Format -&gt; Style menu option, Create and name a new style sheet, indicate through the pull-down menu it is to be character-based, adjust characteristics, assign a keyboard shortcut if you like, you’re off.</p><p><b>Applying Style Sheets</b></p><p>Although it sometimes will try, a text editor such as Word can’t divine which style sheets need to be applied where, but there are tricks that can speed up their assignment. So long as there is a consistent attribute to a style of paragraph, Word’s Search and Replace can do much of applying for you. If every chapter title in a document, for example, includes the word “chapter” followed by a numeral, then search for each instance (type Chapter ^# in the find box), and define the attributes in the replace box to include the Chapter style sheet.</p><p>If every paragraph requiring an indented first line, such as those subsequent to the first paragraph in a section, have already been indented with a tab (not the safest practice – better to indent the first line using paragraph formatting in a style sheet), then it’s simple enough to use Search and Replace to remove each tab in the document (type ^t in the search box), while applying an Indented Paragraph style sheet at the same time.</p><p><b>After All That</b></p><p>Comes  the truly beautiful part. Once style sheets have been assigned, and everything knows its place, the document can be imported into a page layout program, with all applied style sheets intact. Once in a program like Quark or InDesign, extremely precise adjustments can be made to style sheets, including hyphenation and justification preferences, letterspacing, widow and orphan control, default page positioning, much, much more.</p><p><b>And the Web?</b></p><p>Word does have a built-in ability to export directly to <span class="caps">HTML</span>, and does some pretty ambitious conversions of its own style sheets to <span class="caps">CSS</span>, but it simply cannot be trusted to render properly in even Microsoft’s own browsers. In a forthcoming article I’ll discuss using macros to convert Word style sheets into <span class="caps">CSS</span> element formatting.</p>
+<hr class="rule"/>
+</div>
+<aside id="side"><div class="own">
+<p> </p>
+<p> </p><p class="side"><span class="caps">RESOURCES</span></p>
+<p>Text Wrangling</p>
+<p class="res"><a href="../resources/9.html?at=2001-08-16" title="Using Applescripts with Tex-Edit Plus to produce well-formed markup">Scripted Writing for the Web</a></p>
+<p class="res"><a href="../resources/6.html" title="An Introduction to formatting text with style sheets">Intro to Style Sheets</a></p>
+<p class="res"><a href="../resources/4.html" title="Using grep to automate the rearrangement of text">Pattern Matching</a></p>
+<p class="res"><a href="../resources/2.html" title="Using grep to automate the formatting of small caps">Hunting Small Caps</a></p>
+<p>Design</p>
+<p class="res"><a href="../textfaces/index.html" title="20 faces">Twenty Faces</a></p>
+<p class="res"><a href="../writing/index.html" title="Handwritten text through the (western) ages">The Evolution of Writing</a></p>
+<p class="res"><a href="../resources/10.html" title="On the brutalization of letters">Distortion &amp; Feedback</a></p>
+<p class="res"><a href="../maunifesto.html?at=2001-08-16" title="Sometimes empty hype isn't harmless">The Annotated Maunifesto</a></p>
+<p class="res"><a href="../resources/8.html" title="Another repetitive rant, changes tack in the middle, unresolved, crappy really">Priority &amp; Compromise</a></p>
+<p class="res"><a href="../resources/7.html" title="Essay introducing typographic standards to the every-publisher">Typography for Writers</a></p>
+<p>Web</p>
+<p class="res"><a href="../resources/11.html" title="applescripts for google and dictionary.com lookups">Web Lookup Scripts</a></p>
+<p class="res"><a href="../resources/5.html?at=2001-08-16" title="Like the fiction of the 1980s, it's what isn't said that's more interesting than what is">Blocking Ads</a></p>
+<p> </p>
+</div></aside>
+<aside id="side2"><div class="own">
+
+</div></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../archive.html">All posts</a> &middot; <a href="../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../";</script>
+<script src="../sidebars.js"></script>
+</body>
+</html>

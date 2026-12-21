@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-era="helvetica" data-theme="helvetica" data-date="2008-04-16">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: No one tagged me</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="article">
+<meta property="og:title" content="No one tagged me">
+<meta property="og:url" content="https://textism.org/2008/04/16/no.one.tagged.me">
+<meta property="og:description" content="But as I am it seems now firmly in the post-relaunch probation period during which the author is tempted nay eager to participate in silly interthingy memes before sliding into the inevitable…">
+<meta property="og:image" content="https://textism.org/img/card-helvetica.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../../themes.css">
+<link rel="icon" href="../../../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../../../feed">
+<script src="../../../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../../../index.html"><span>Textism</span></a>
+<div id="main">
+<article class="post"><h3 class="post-head"><a href="../../../2008/04/16/no.one.tagged.me.html" title="Permanent link">No one tagged me</a><span class="perm"><a href="../../../2008/04/16/no.one.tagged.me.html">::</a></span> <time datetime="2008-04-16">16 Apr 2008, 10am</time></h3>
+<p>But as I am it seems now firmly in the post-relaunch probation period during which the author is tempted nay eager to participate in silly <a href="https://web.archive.org/web/20080416/http://diveintomark.org/archives/2008/04/15/history-meme">interthingy memes</a> before sliding into the inevitable bullheaded yet oddly untenable above-all-that stance:</p>
+<pre>cudgel:~ history|awk '{a[$2]++} END{for(i in a){
+printf "%5d\t%s \n",a[i],i}}'|sort -rn|head</pre>
+<pre>  194   svn
+   60   cd
+   36   utx
+   36   rm
+   34   ssh
+   33   ls
+   17   mate
+   17   gtx
+   13   sudo
+   11   mv
+</pre>
+<p>utx is a shell script that looks for anything new in the /img dir, does svn add and svn ci on those, before sshing into this server and doing svn up on any recent commits.</p>
+<p>gtx logs into this server, dumps the textism database, logs out, rsyncs down the mysqldump and inserts it into the local copy.</p>
+<p>I shall now tag <a href="https://web.archive.org/web/20080416/http://ftrain.com">Ford</a> because I genuinely want to know.</p>
+<p>In about twelve minutes, <em>nyuuuuurd</em> will be shouted from upstairs.</p>
+<p><span class="caps">UPDATE</span> andrewlkho on twitter points out a tidier way:</p>
+<pre>history|awk '{print $2}'|sort|uniq -c|sort -rn|head</pre>
+</article>
+<hr class="rule">
+<p class="nav"><a href="../../../2008/04/16/some.day.you.will.know.what.you.are.doing.html">&#8592; Some day you will know what you are doing</a> | <a href="../../../index.html?top=d2008-04-16-no.one.tagged.me">Home</a> | <a href="../../../2008/04/17/shiny.shiny.html">Shiny shiny &#8594;</a></p>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../../../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../../../archive.html">All posts</a> &middot; <a href="../../../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../../../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../../../";</script>
+<script src="../../../sidebars.js"></script>
+</body>
+</html>

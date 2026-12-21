@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-era="on-message" data-theme="on-message" data-date="2001-04-02">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textism: Web Writing Applescripts</title>
+<meta property="og:site_name" content="Textism">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Web Writing Applescripts">
+<meta property="og:url" content="https://textism.org/article/326">
+<meta property="og:description" content="After stamping my feet awhile ago about the dearth of writing tools suited to producing well-formed copy for the web, I’ve written a suite of AppleScripts that approximate some of what I was…">
+<meta property="og:image" content="https://textism.org/img/card-on-message.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../themes.css">
+<link rel="icon" href="../img/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Textism" href="../feed">
+<script src="../theme.js"></script>
+</head>
+<body>
+<div id="container">
+<a id="masthead" href="../index.html"><span>Textism</span></a>
+<div id="main">
+<article class="post"><h3 class="post-head"><a href="../article/326.html" title="Permanent link">Web Writing Applescripts</a><span class="perm"><a href="../article/326.html">::</a></span> <time datetime="2001-04-02">2 April 2001</time></h3>
+<p>
+	After <a href="../article/79.html" title="a call for tools">stamping my feet</a> awhile ago about the dearth of writing tools suited to producing well-formed copy for the web, I’ve written a suite of AppleScripts that approximate some of what I was yammering about: reducing the agony of coding text. The holy grail remains an application that can switch transparently between styled text and code view, but it’s a start.
+</p>
+<p>
+	With the advent of <a href="https://web.archive.org/web/20010402/http://blogger.com" title="Pyra home">Blogger</a> et al., and the rise of database-driven content management systems, web authors are doing a lot less page construction and a lot more pasting of text into forms. But preparing good copy for the web is cumbersome at best: formatting with tags is counterintuitive to those used to word processors. Typographic standards, consistent formatting and browser compatibility all suffer. Scripts running on web servers can take care of some formatting, but only some.
+</p>
+<p>
+	On the other hand, writing and revising copy entwined in the barbed wire of markup is murder, and previewing in a browser is too much of a snag. 
+</p>
+<p>
+	So the goal here is to afford authors tools that function within a familiar word processing environment, which simplify the process of marking up text, and ensure that analphabetics such as dashes and quotation marks are properly formatted.
+</p>
+<p>
+<b>NB</b>: these scripts are designed to work with Tom Bender’s excellent shareware text editor <a href="https://web.archive.org/web/20010402/http://www.nearside.com/trans-tex/" title="Nearside software home">Tex-Edit Plus</a>, though anyone with a bit of scripting chutzpah can tweak for use with any styled text editor. Er, no. They don’t work on Windows.
+</p>
+<p>
+<b>What the scripts do</b>
+</p>
+<p>
+<span class="title">Generic Tag Wrapper</span> [ shift-cmd-t ]
+</p>
+<blockquote>
+	Wraps any tag around selected text. Defaults to Span with a prompt for a Class attribute, because that’s what I use most.
+</blockquote>
+<p>
+<span class="title">Georgify</span> [ shift-cmd-g ] 
+</p>
+<blockquote>
+	This is optional, merely a quick way to convert the writing environment to Matthew Carter’s <a href="https://web.archive.org/web/20010402/http://microsoft.com/typography/fontpack/default.htm" title="Georgia: A splendid serifed font for onscreen reading">Georgia</a> 17pt: a solid onscreen writing setup. 
+</blockquote>
+<p>
+<span class="title">Hyperlink Tag Wrapper</span> [ shift-cmd-h ]
+</p>
+<blockquote>
+	Wraps hyperlink tags around selected text. Most useful if you’ve copied a <span class="caps">URL</span> from somewhere else. Prompts for a Title attribute: leave this blank if you don’t use Title.
+</blockquote>
+<p>
+<span class="title">List Maker</span> [ shift-cmd-L ]
+</p>
+<blockquote>
+	Quickly formats a numeric or bulleted list. Enter values through a popup window.
+</blockquote>
+<p>
+<span class="title">Load in IE</span> [ shift-cmd-e ]
+	</p><blockquote>
+		Previews the current state of the text in Internet Explorer. Useful for checking links and formatting. Working on a way to link style sheets at the same time, but this works nicely. 
+	</blockquote>
+<p>
+<span class="title">Load in IE with <span class="titlecaps">CSS</span> </span> [ shift-cmd-r ] <span class="caps"> <b>NEW</b> </span>
+</p>
+<ul>
+<li>
+			Creates a temporary <span class="caps">HTML</span> file with Latin-1 language declarations
+		</li>
+<li>
+			Prompts for the <span class="caps">URL</span> of a <span class="caps">CSS</span> file
+		</li>
+<li>
+			Loads the temporary page in IE and previews the text with <span class="caps">CSS</span> formatting
+		</li>
+<li>
+			Remembers the last supplied <span class="caps"> CSS URL</span>
+</li>
+</ul>
+<p>
+<span class="title">Markup Noise Reducer</span> [ shift-cmd-n ]
+	</p>
+<blockquote>
+		Changes the format of all tags to small, blue and Monaco. If you’ve used the Georgify script, this will leave your copy standing tall, proud and Georgified.
+	</blockquote>
+<p>
+<span class="title">Preflight Cruncher</span> [ shift-cmd-c ] <span class="caps"> <b>UPDATED</b> </span>
+</p>
+<blockquote>
+		The last step. Run this script to automatically convert dodgy characters to <span class="caps">HTML</span> entities, check block-level formatting, wrap text styled as bold or italic in appropriate tags, and a few other things. Updated April 22:
+	</blockquote>
+<ul>
+<li>
+			Paragraphs formatted with indentation are converted to &lt;blockquote&gt;
+		</li>
+<li>
+			Entity conversions vastly expanded
+		</li>
+<li>
+			Block formatting less error-prone
+		</li>
+</ul>
+<p>
+<span class="title"> <span class="titlecaps">URL</span> Grabber</span> [ shift-cmd-u ]
+	</p>
+<blockquote>
+		A more efficient version of the Hyperlink Tag Wrapper. Useful for adding links to copy while browsing. Quietly asks Internet Explorer what the current loaded web page is, makes a hyperlink from its URL, then asks for a Title attribute, politely loading the title of the web page as a default.
+	</blockquote>
+<p>
+<b> <a href="https://web.archive.org/web/20010402/http://www.textism.com/resources/textism_texedit_scripts.sit.hqx" title="Download from www.textism.com">Download Textism WebWriting for Tex-Edit Plus</a> </b>
+<br/>
+			Updated April 22
+		</p>
+</article>
+<hr class="rule">
+<p class="nav"><a href="../article/95.html">&#8592; Pacific Standard Time</a> | <a href="../index.html?top=a326">Home</a> | <a href="../article/96.html">Better Living &#8594;</a></p>
+</div>
+<aside id="side"></aside>
+<aside id="side2"></aside>
+<footer id="foot">
+<p class="formerly"><span class="caps">THIS HAS BEEN TEXTISM</span></p>
+<p>A division of <a href="../cardigan/index.html">Cardigan Industries</a></p>
+<p><span class="caps">ISSN 1496-7596</span></p>
+<div id="foot-own"></div>
+<p><a href="../archive.html">All posts</a> &middot; <a href="../about-this-archive.html">About this archive</a><span class="feed feed-foot"> &middot; <a href="../feed">Feed</a></span></p>
+</footer>
+</div>
+<script>window.TEXTISM_ROOT="../";</script>
+<script src="../sidebars.js"></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+/* Textism archive themes. Values come from Dean Allen's own stylesheets, with
+   the fixes noted per theme. Every theme styles the same page skeleton. */
+
+* { box-sizing: border-box; }
+td, th { box-sizing: content-box; }  /* A width that Dean gave a table cell was the width of its text */
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: #000; }
+img { max-width: 100%; height: auto; }
+#masthead { display: block; background-repeat: no-repeat; background-size: contain; }
+#masthead span { position: absolute; left: -9999px; }
+#side a[href], #side2 a[href] { word-break: normal; }
+.post, #main { overflow-wrap: break-word; }
+.post pre, #main pre { overflow-x: auto; max-width: 100%; }
+.rule { border: 0; margin: 0; }
+.lost { font-style: italic; color: #777; }
+.scroll { max-width: 100%; overflow-x: auto; }
+.textile-dingus textarea { display: block; width: 100%; max-width: 450px; box-sizing: border-box; padding: 5px;
+  font: 12px/1.4 Menlo, Monaco, monospace; }
+.textile-dingus button { font-size: 11px; padding: 3px 8px; margin: 0.6em 0; }
+.dingus-preview:not(:empty) { margin-top: 1em; padding-top: 0.5em; border-top: 1px dotted #999; }
+.lost-img {
+  display: flex; align-items: center; justify-content: center; width: 100%;
+  box-sizing: border-box; min-height: 3em; padding: 0.5em;
+  border: 1px dashed #aaa; color: #888; font: italic 11px/1.3 Georgia, serif; text-align: center;
+}
+.lost-img.small {
+  display: inline-block; min-height: 0; padding: 0; vertical-align: bottom;
+  background: repeating-linear-gradient(45deg, transparent 0 4px, rgba(0,0,0,.08) 4px 5px);
+}
+#main td, #main code { overflow-wrap: anywhere; }
+.gone { color: inherit; }
+/* A design whose sidebar holds Dean's own feed link shows no second link in the footer. */
+.side-feed .feed-foot { display: none; }
+hr.rule { height: 4px; }
+
+/* Pages kept in several dated versions: theme.js shows one */
+.version { display: none; }
+.version.on { display: block; }
+.version-note { font-size: 0.85em; opacity: 0.75; margin-top: 2em; }
+
+/* The theme switcher belongs to the archive, not to any period design */
+#switcher {
+  position: fixed; right: 12px; bottom: 12px; z-index: 10;
+  font: 12px/1.3 -apple-system, "Helvetica Neue", Arial, sans-serif; color: #333;
+  background: #fff; border: 1px solid #bbb; padding: 5px 8px; border-radius: 3px;
+}
+#switcher select { font: inherit; max-width: 12.5em; }
+@media print { #switcher { display: none; } }
+
+/* ==== The designs of 2001 to 2003 ====================================================
+   Each rule here is one of Dean's own, from his stylesheet of the time, moved to this archive's
+   page parts. His words for a part are in brackets where the archive's differ: the post title
+   was "span.title" and then "h3", the "::" link "span.permlink", the date "span.caps" and then
+   "span.date". Sizes, colours and spaces are his. Where a rule has no source, a note says so.
+
+     2001 (On Message, Now Expensive)   /common/textism.css as captured 25 October 2001
+     Property Is Theft                  the same file as captured 13 November 2002
+     Philology, Foxtism                 /css.css as captured 25 August 2003
+
+   No copy from the months of On Message is in the record, and none of Inertia's stylesheet
+   at all, so those two take the rules of October 2001. Property Is Theft had two layouts:
+   to early August 2002 it was the table of 2001, with the sidebar on the left. This archive
+   shows the second layout for all of it. */
+
+/* -- Rules that all three stylesheets have in the same words */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) body, html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) p { color: #000; background-color: #fff; font-family: Verdana, Tahoma, Arial, Helvetica, sans-serif; font-size: 11px; }  /* [body, p] */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) p { line-height: 18px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) blockquote { line-height: 18px; margin-left: 18px; margin-right: 0; font-size: 11px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .caps { font-size: 10px; letter-spacing: .09em; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .titlecaps { font-size: 12px; letter-spacing: .1em; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) a:link { color: #996633; font-weight: normal; text-decoration: none; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) a:visited { color: #666666; font-weight: normal; text-decoration: none; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) a:hover { text-decoration: underline; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .emdash { font-family: Arial, Helvetica; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .smaller { color: #000; font-size: 10px; line-height: 16px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) small { color: #990000; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; line-height: 18px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) img { border: 0; }
+/* The date [span.caps, span.date]. He typed it in capitals; here the capitals come from the style. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) time { font-size: 10px; letter-spacing: .09em; text-transform: uppercase; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) time::before { content: "Posted "; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .post-head > a:link, html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .post-head > a:visited { color: #000; }  /* The title was not a link */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #masthead { grid-area: head; width: 500px; max-width: 100%; height: 124px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #main { grid-area: main; min-width: 0; text-align: left; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #side { grid-area: side; text-align: left; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #side2 { display: none; }
+/* The rule between posts [p > img, 360 by 4] */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) hr.rule { width: 100%; max-width: 360px; height: 4px; margin: 11px 0; background: url(img/rule.gif) no-repeat left top / 100% 4px; }
+/* His page ended 8px under the last line. The space below it here is for the archive's theme menu. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #foot { grid-area: foot; text-align: center; padding-bottom: 50px; }
+
+/* The picture under the footer's three lines. In his page of 2001 a line that held only a
+   picture was as tall as the picture, so it is a block here. From August 2002 it had 30px above and below. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"],[data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #foot-own img { display: block; margin: 0 auto; }
+html[data-theme="theft"] #foot-own img { margin: 41px auto 30px; }  /* His 30px, and the 11px under the line above, which a block would swallow */
+
+/* -- 2001: the table. A sidebar of 130px on the left, 10px, a column of 360px. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #container {
+  display: grid; width: 500px; max-width: 100%; margin: 8px auto 0; column-gap: 10px;
+  grid-template-columns: 130px 360px; grid-template-areas: "head head" "side main" "foot foot";
+}
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) .post-head { font-size: 11px; font-weight: normal; line-height: 18px; margin: 11px 0; }  /* [the p that held the title] */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) .post-head > a { font-family: Georgia, Times, "Times New Roman", Palatino, Verdana, Tahoma, Helvetica; font-size: 14px; }  /* [.title] */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) .perm { padding-left: 10px; padding-right: 10px; margin-right: -.352em; }  /* [span.permlink]. The margin takes back the space that this archive's markup has after it. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #main h1 { color: #990000; background-color: #fff; font-family: Georgia, Verdana, Tahoma, Helvetica; font-size: 24px; font-weight: normal; line-height: 24px; margin-top: 20px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #main h3:not(.post-head) { color: #666666; background-color: #fff; font-family: Georgia, Verdana, Tahoma, Helvetica; font-size: 18px; font-weight: normal; line-height: 20px; margin-top: 20px; }
+/* He had no rule for h2 in 2001, and no page of his from then has one. This archive's own
+   headings take his rule for h3, the second size of heading that he used. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #main h2 { color: #666666; font-family: Georgia, Verdana, Tahoma, Helvetica; font-size: 18px; font-weight: normal; line-height: 20px; margin-top: 20px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) p.side { color: #000; font-size: 10px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) p.res { color: #000; font-size: 10px; line-height: 14px; margin-bottom: 3px; margin-top: 9px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) li, html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) ol, html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) ul { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; line-height: 18px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) input, html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) textarea { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; line-height: 18px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) .strike { text-decoration: line-through; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #foot p { margin: 11px 0; }
+/* Under the masthead his table had a row of 20px with nothing in it. At the top of a table cell
+   the browser of the time gave the first paragraph no space above, so the first title sat on the row. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #main, html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #side { margin-top: 20px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #main > .post:first-of-type > .post-head { margin-top: 0; }
+/* His link to older posts was bare words after the last rule, with no paragraph around it. Under the
+   table came one empty paragraph, and then the three lines of the footer. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) .nav { margin: 0; line-height: normal; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #foot { margin-top: 29px; }  /* The empty paragraph: its line of 18px and 11px above it */
+/* In April 2001 the link to older posts was a paragraph of its own under the table, with an empty
+   paragraph above it and one below: 98px from the last rule to the footer, where September 2001 has 64. */
+html[data-theme="on-message"] .nav { margin-top: 40px; line-height: 18px; }  /* 11px under the rule, and the empty paragraph: 18px and 11px */
+
+/* -- Property Is Theft, Philology, Foxtism: the page of blocks. 530px wide; the column is
+   350px [#left, #content] and the sidebar 130px [#right, #navright], with 20px between. */
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) body { text-align: center; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #container {
+  display: grid; width: 530px; max-width: 100%; margin: 8px auto 0; text-align: center;
+  grid-template-columns: 350px 20px 130px 30px; grid-template-areas: "head head head head" "main . side ." "foot foot foot foot";
+}
+/* His rule picture was 360px wide in the column of 350px, and came 10px out of it */
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) hr.rule { width: 360px; max-width: none; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #main { margin-top: 5px; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #side { background: #fff; margin-top: 20px; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #foot { margin-top: 20px; margin-bottom: 20px; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) h3 { font-family: Georgia, Times, "Times New Roman", Palatino, Verdana, Tahoma, Helvetica; font-size: 14px; line-height: 18px; font-weight: normal; text-decoration: none; margin: 10px 0 0 0; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .perm { font-size: 11px; font-family: Verdana, Tahoma, Arial, Helvetica, sans-serif; margin-left: 8px; margin-right: 8px; font-weight: normal; }  /* [span.permlink] */
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) time { font-family: Verdana, Tahoma, Arial, Helvetica, sans-serif; font-weight: normal; }  /* [span.date] */
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) #main h2 { font-family: Georgia, Times, Serif; font-size: 18px; color: #000; font-weight: normal; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .hilite { background-color: #FF9; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .gcaps { font-size: 10px; letter-spacing: .09em; color: red; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) p.res { color: #000; font-size: 10px; line-height: 14px; margin: 0 0 8px 0; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) a.outgoing:link { color: #C33; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) input, html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) textarea { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; line-height: 140%; background-color: #eee; border-color: #999 #FFF #FFF #999; border-width: 1px; border-style: solid; float: none; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) select { background-color: #eee; font-family: Verdana, Trebuchet; font-size: 10px; border-color: #FFF #999 #999 #FFF; border-width: 1px; border-style: solid; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) option { background-color: #eee; font-family: Verdana, Trebuchet; font-size: 10px; }
+
+html[data-theme="theft"] #main h1 { font-family: Georgia, Times, Serif; font-size: 24px; color: red; font-weight: normal; }
+html[data-theme="theft"] code { font-size: larger; font-family: Courier, "Courier New", monospace; }  /* The font is from his stylesheet of 10 December 2002 */
+html[data-theme="theft"] p.side { color: #000; font-size: 10px; margin: 10px 0 2px 0; }
+html[data-theme="theft"] li, html[data-theme="theft"] ol, html[data-theme="theft"] ul { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; line-height: 18px; }
+/* His rule laid a picture of a stroke, /common/strike4.gif, behind the words */
+html[data-theme="theft"] .strike { background-image: url(img/strike4.gif); background-repeat: repeat-x; }
+
+html:is([data-theme="philology"],[data-theme="foxtism"]) #main { background: #fff; }
+/* In 2003 the rule picture stood alone between two posts, with no paragraph around it, and the
+   title line had a space after the title and one more after the "::". */
+html:is([data-theme="philology"],[data-theme="foxtism"]) hr.rule { margin: 0; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) .post-head > a:first-child::after, html:is([data-theme="philology"],[data-theme="foxtism"]) .perm::after { content: " "; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) #main h1 { font-family: Georgia, Times, Serif; font-size: 24px; color: black; font-weight: normal; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) code { font-size: larger; font-family: Courier, "Courier New", Monospace; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) acronym { font-size: 10px; letter-spacing: .09em; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) .gray { color: gray; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) p.side { color: #000; font-size: 10px; margin: 10px 0 2px 0; line-height: 14px; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) p.related { color: #000; font-size: 10px; line-height: 12px; margin: 0 0 2px 0; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) li { margin-left: 9px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; line-height: 18px; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) #side li { font-size: 10px; margin: 0 0 0 -2em; line-height: 14px; list-style: square outside; }
+html:is([data-theme="philology"],[data-theme="foxtism"]) p.noted { margin: 0 0 0 9px; text-indent: -8px; font-size: 10px; line-height: 14px; }
+
+/* Mastheads */
+html[data-theme="on-message"] #masthead { background-image: url(img/masthead-on-message.gif); }
+html[data-theme="now-expensive"] #masthead { background-image: url(img/masthead-now-expensive.gif); }
+html[data-theme="theft"] #masthead { background-image: url(img/masthead-theft.gif); }
+html[data-theme="philology"] #masthead { background-image: url(img/masthead-philology.gif); }
+/* The masthead of Philology came some weeks before its page did: see EARLY_MASTHEAD in build.py.
+   And the old system made its pages in the design of Property Is Theft to the end, under the
+   masthead of the day: that of Philology from 2003, and the pear from that December. */
+html[data-theme="theft"][data-mast="philology"] #masthead { background-image: url(img/masthead-philology.gif); }
+html[data-theme="theft"][data-mast="pear"] #masthead { height: 142px; background-image: url(img/masthead-pear.gif); }
+html[data-theme="theft"][data-mast="pear"][data-table] #masthead { margin: 11px 0; }  /* On his table page the pear was in a paragraph */
+html[data-theme="foxtism"] #masthead { background-image: url(img/masthead-foxtism.gif); }
+
+/* Inertia, March 2001. Its logo and stylesheet were never archived. The wordmark
+   is set in type, and the type follows the next stylesheet Dean published. */
+html[data-theme="inertia"] #masthead {
+  height: auto; font: normal 44px/1 Georgia, Times, serif; letter-spacing: .08em;
+  color: #963; padding: 28px 0 22px 140px; text-decoration: none;
+}
+html[data-theme="inertia"] #masthead span { position: static; }
+html[data-theme="inertia"] #side { visibility: hidden; }
+
+/* ==== Pear, October 2003 to 2008 ======================================================
+   Dean's /common/css.css as captured 16 February 2004, rule for rule. From February 2004 his
+   pages took their stylesheet from an address that no capture holds; this file was captured in
+   the same week. His three columns were floats in a box of 760px with 10px of padding:
+   150px [#left], 450px [#center], 150px [#right], with 5px between. Here they are a grid of
+   the same sizes, so that the sidebars cannot lie over a long post. His stylesheet had two
+   tricks for the Internet Explorer of the time, which are not needed. */
+html[data-theme="pear"] body { background-color: #fff; }
+html[data-theme="pear"] p, html[data-theme="pear"] blockquote, html[data-theme="pear"] li, html[data-theme="pear"] h3 { font-family: Verdana, "Lucida Grande", Tahoma, Helvetica; font-size: 11px; line-height: 18px; text-align: left; padding-left: 10px; padding-right: 10px; }
+html[data-theme="pear"] blockquote { margin-left: 20px; margin-right: 0; }
+html[data-theme="pear"] #side p, html[data-theme="pear"] #side2 p { line-height: 15px; font-size: 10px; }
+html[data-theme="pear"] #side2 p { text-align: right; }
+html[data-theme="pear"] #container {
+  display: grid; width: 780px; max-width: 100%; margin: 10px auto; padding: 10px; column-gap: 5px;
+  grid-template-columns: 150px 450px 150px; grid-template-areas: "head head head" "left main right" "foot foot foot";
+}
+html[data-theme="pear"] #masthead { grid-area: head; width: 500px; max-width: 100%; height: 142px; margin: 0 auto; background-image: url(img/masthead-pear.gif); }
+html[data-theme="pear"] #side2 { grid-area: left; padding-top: 100px; }
+html[data-theme="pear"] #main { grid-area: main; padding-top: 30px; min-width: 0; }
+html[data-theme="pear"] #side { grid-area: right; padding-top: 100px; }
+html[data-theme="pear"] #foot { grid-area: foot; margin-top: 5px; text-align: center; padding-bottom: 50px; }  /* The space below is for the archive's theme menu */
+html[data-theme="pear"] #foot p { text-align: center; }
+html[data-theme="pear"] a { color: black; text-decoration: none; border-bottom: 1px #ccc solid; }
+html[data-theme="pear"] #side a, html[data-theme="pear"] #side2 a { border: 0; color: #C00; }
+html[data-theme="pear"] h3 { font-weight: normal; }
+html[data-theme="pear"] h3 a { border: 0; font-weight: normal; font-family: Georgia, Times, Serif; font-size: 14px; }
+html[data-theme="pear"] .caps { letter-spacing: 0.1em; font-size: 10px; }
+/* He had no rule for h1 or h2 in this design. A page's own headings take the type of his post titles. */
+html[data-theme="pear"] #main h1, html[data-theme="pear"] #main h2 { font: normal 14px/18px Georgia, Times, Serif; margin: 11px 0; padding: 0 10px; }
+/* The date came after the title as plain words in the heading: "Title - 6 days ago", and from
+   February 2004 "Title · 1 day ago". He had no "::" link then. */
+html[data-theme="pear"] .perm { display: none; }
+html[data-theme="pear"] time::before { content: "\00B7\00A0"; }
+/* Between posts he set three stars in a centred paragraph */
+html[data-theme="pear"] hr.rule { height: auto; margin: 11px 0; overflow: visible; text-align: center; font: 11px/18px Verdana, "Lucida Grande", Tahoma, Helvetica; color: #000; }
+html[data-theme="pear"] hr.rule::after { content: "*\00A0*\00A0*"; }
+html[data-theme="pear"] #foot .formerly { display: none; }
+/* His home page of December 2005 to 2007 had the Textpattern logo in the footer, as a link, with
+   "margin-top:6em" in the tag */
+html[data-theme="pear"] #foot-own img { margin-top: 6em; }
+
+/* ==== Helvetica, April 2008 on =========================================================
+   Dean's /css/textism.css, the one version in the record, rule for rule. His first rule took
+   every margin, border and colour off every element, so the rules here name each part. His
+   menu showed only under the pointer [#hover, #tnav]; here it shows at all times, below the
+   posts, and the 800px page gets narrower on a phone. */
+html[data-theme="helvetica"] body { background-color: #fff; font: normal 1em/1.71em 'Helvetica Neue', 'HelveticaNeue', helvetica, sans-serif; }
+html[data-theme="helvetica"] #container { width: 800px; max-width: 100%; margin: 0 auto; padding-bottom: 3em; }  /* [#main] */
+html[data-theme="helvetica"] #main *, html[data-theme="helvetica"] #masthead { margin: 0; padding: 0; border: 0; color: #000; text-decoration: none; font-family: inherit; font-size: 100%; vertical-align: baseline; }  /* [*] */
+html[data-theme="helvetica"] #main p, html[data-theme="helvetica"] #main h2, html[data-theme="helvetica"] #main h3, html[data-theme="helvetica"] #main h4, html[data-theme="helvetica"] #main ol, html[data-theme="helvetica"] #main ul, html[data-theme="helvetica"] #main dd, html[data-theme="helvetica"] #main pre { margin-bottom: .5em; margin-top: .5em; margin-right: 160px; margin-left: 160px; font-weight: normal; }
+html[data-theme="helvetica"] #main p { margin-bottom: .71em; }
+html[data-theme="helvetica"] #main p.photo { margin-left: 0; margin-right: 0; margin-top: 1em; }
+html[data-theme="helvetica"] #main p a, html[data-theme="helvetica"] #main li a { border-bottom: 1px solid #C1C1C1; padding-bottom: 2px; }
+html[data-theme="helvetica"] #main p a:hover, html[data-theme="helvetica"] #main li a:hover, html[data-theme="helvetica"] #main .post-head a:hover { color: #A90000; border: 0; }
+html[data-theme="helvetica"] #main blockquote { padding-left: 1em; color: #666; }
+/* The masthead [h1]. Above it were the 3em of his menu box and its own margin of 1em. Under it
+   were its margin of .2em and one empty line, less the 1.5em by which the menu box pulled the
+   page up: 13.36px in all. Its line was the 27.36px of the body, less than the letters' height. */
+html[data-theme="helvetica"] #main { padding-top: 13.36px; }
+html[data-theme="helvetica"] #masthead { margin: 98px 0 0 151px; padding: 0; font-size: 50px; color: #666; font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue", helvetica, sans-serif; font-weight: 300; }
+html[data-theme="helvetica"] #masthead span { position: static; }
+/* The post title [h2]. The title was a link, and the link was black: red showed only under the pointer. */
+html[data-theme="helvetica"] #main .post-head { margin-top: 1.5em; margin-bottom: .71em; font-size: 1.5em; color: #A90000; position: relative; }
+/* In 2008 his h1 was the masthead and his h2 the post title, and a heading inside a post was an
+   h4. So a page's own title [h1] here takes his rule for h2, and a heading under it [h2] his rule for h4. */
+html[data-theme="helvetica"] #main h1 { margin: 1.5em 160px .71em; font-size: 1.5em; font-weight: normal; color: #A90000; }
+html[data-theme="helvetica"] #main h2, html[data-theme="helvetica"] #main h4 { margin-top: 1.5em; font-size: 1em; text-transform: uppercase; letter-spacing: .1em; }
+html[data-theme="helvetica"] #main .caps { text-transform: uppercase; letter-spacing: .1em; font-size: 90%; }
+/* The date [h3 > span.outleft]: in the left margin, beside the first line under the title */
+html[data-theme="helvetica"] #main time { position: absolute; left: -160px; top: calc(100% + 17.04px); width: 135px; padding-right: 20px; box-sizing: content-box; text-align: right; color: #666; font-size: 60%; }
+html[data-theme="helvetica"] #main .outleft { float: left; clear: right; margin-left: -160px; width: 135px; padding-right: 20px; box-sizing: content-box; text-align: right; color: #666; font-size: 90%; }
+html[data-theme="helvetica"] #main .outright { float: right; clear: right; margin-right: -160px; width: 135px; box-sizing: content-box; text-align: left; color: #666; padding-left: 20px; font-size: 90%; }
+html[data-theme="helvetica"] #main .outright em, html[data-theme="helvetica"] #main .outright strong, html[data-theme="helvetica"] #main .outright cite, html[data-theme="helvetica"] #main .outright a,
+html[data-theme="helvetica"] #main .outleft em, html[data-theme="helvetica"] #main .outleft strong, html[data-theme="helvetica"] #main .outleft cite { color: #666; }
+html[data-theme="helvetica"] #main pre, html[data-theme="helvetica"] #main code { font: normal 1em/1.71 monospace; }
+html[data-theme="helvetica"] .perm { display: none; }
+html[data-theme="helvetica"] hr.rule { display: none; }
+/* His link to older posts [#bottomnav] */
+html[data-theme="helvetica"] #main .nav { text-align: center; margin: 1em auto; }
+html[data-theme="helvetica"] #main .nav a { margin-right: 1em; margin-left: 1em; border: 0; }
+/* The archive's menu, in the type of his [#tnav li] */
+html[data-theme="helvetica"] #side { padding: 0 160px; }
+html[data-theme="helvetica"] #side ul { list-style: none; margin: .5em 0 1em; padding: 0; }
+html[data-theme="helvetica"] #side li { display: inline; margin-right: 1em; font-size: 90%; }
+html[data-theme="helvetica"] #side a { border: 0; color: #000; text-decoration: none; }
+html[data-theme="helvetica"] #side2, html[data-theme="helvetica"] #foot { display: none; }
+html:not([data-theme="helvetica"]) .outright, html:not([data-theme="helvetica"]) .outleft {
+  display: block; color: #666; font-size: 90%; margin: .5em 0 .5em 18px;
+}
+
+/* Dean's pages that were not posts had his own names on their parts: the title [.title], the "::"
+   [span.permlink] and the date [span.date]. The rules are those of his stylesheets, as above. */
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) .title { font-family: Georgia, Times, "Times New Roman", Palatino, Verdana, Tahoma, Helvetica; font-size: 14px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) span.permlink { padding-left: 10px; padding-right: 10px; }
+html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #main td, html:is([data-theme="inertia"],[data-theme="on-message"],[data-theme="now-expensive"]) #side td { color: #000; font-family: Verdana, Tahoma, Arial, Helvetica, sans-serif; font-size: 11px; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) .title { font-family: Georgia, Times, "Times New Roman", Palatino, Helvetica; font-size: 14px; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) span.permlink { font-size: 11px; font-family: Verdana, Tahoma, Arial, Helvetica, sans-serif; margin-left: 8px; margin-right: 8px; font-weight: normal; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"]) span.date { font-family: Verdana, Tahoma, Arial, Helvetica, sans-serif; font-size: 10px; letter-spacing: .09em; font-weight: normal; }
+html[data-theme="theft"] acronym { font-size: 10px; letter-spacing: .09em; }
+html[data-theme="theft"] .gray { color: gray; }
+html[data-theme="theft"] p.related { color: #000; font-size: 10px; line-height: 12px; margin: 0 0 2px 0; }
+/* The old system made its pages as the table of 2001 to the end: 500px wide, with the page's own
+   side column at the left. [data-table] is on a page of that kind from 2002 or 2003. */
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"])[data-table] #container {
+  width: 500px; column-gap: 10px; grid-template-columns: 130px 360px; grid-template-areas: "head head" "side main" "foot foot";
+}
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"])[data-table] #main, html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"])[data-table] #side { margin-top: 20px; text-align: left; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"])[data-table] #main > p:first-child, html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"])[data-table] #main > .version > p:first-child { margin-top: 0; }
+html:is([data-theme="theft"],[data-theme="philology"],[data-theme="foxtism"])[data-table] #foot { width: auto; }
+/* A page with an old doctype, or none, was laid out in the browser's old way. Two effects of that
+   show in its tables: a table does not take the type size of the page, and the first and last
+   paragraphs in a cell have no space above and below. */
+html[data-quirks] #main table { font-size: medium; font-weight: normal; font-style: normal; line-height: normal; text-align: start; white-space: normal; }
+html[data-quirks] :is(#main td, #main, #main > .version, #side > .own, #side > .own > .version) > :is(p, blockquote, ul, ol, dl, pre, h1, h2, h3, h4, h5, h6):first-child { margin-top: 0; }
+html[data-quirks] #main td > :is(p, blockquote, ul, ol, dl, pre, h1, h2, h3, h4, h5, h6):last-child { margin-bottom: 0; }
+/* What is left of a form on such a page: boxes where its fields were */
+.was-field { display: inline-block; box-sizing: border-box; max-width: 100%; height: 20px; border: 1px solid #999; background: #fff; vertical-align: middle; cursor: not-allowed; }
+.was-area { display: block; }
+.was-button { display: inline-block; padding: 1px 8px; border: 1px solid #999; border-radius: 3px; background: #eee; color: #777; font: 10px/14px Verdana, Arial, Helvetica, sans-serif; cursor: not-allowed; }
+
+/* A page of Dean's with no columns: its text ran the full width under the masthead, in tables of
+   its own. The frame gives it that width in every design. */
+html[data-wide][data-theme] #main { grid-column: 1 / -1; margin-top: 0; }  /* The space under the masthead is in the page's own table */
+html[data-wide]:not([data-theme="helvetica"]) #side, html[data-wide]:not([data-theme="helvetica"]) #side2 { display: none; }
+/* The design of 2008 set its text in from both sides. In a table of an old page that would leave no room. */
+html[data-theme="helvetica"] #main td :is(p, h1, h2, h3, h4, ol, ul, dd, pre) { margin-left: 0; margin-right: 0; }
+html[data-theme="helvetica"] #main td { padding: 3px; vertical-align: top; }
+
+/* Comments, from the months in 2003 when Dean allowed them */
+.comments { margin-top: 2em; }
+.comments ol { padding-left: 1.6em; }
+.comments li { margin-bottom: 1em; }
+
+/* Shared list pages */
+.archive-year { margin-top: 1.5em; }
+.archive-list { list-style: none; padding: 0; margin: 0; }
+.archive-list time { position: static !important; display: inline-block; width: 7.5em; text-align: left !important; }
+.archive-list time::before { content: none !important; }
+.search-box { width: 100%; font-size: 16px; padding: 4px; }
+/* Dean's first rule of 2008 takes the border off everything, and this box needs one to be seen. It lines up with the heading. */
+html[data-theme="helvetica"] #main .search-box { box-sizing: border-box; width: calc(100% - 320px); margin: 0 160px; padding: 4px; border: 1px solid #999; }
+
+/* Phones: every theme falls to one column, sidebars after the text. This layout is the
+   archive's own. Dean's pages had none for a screen this narrow. */
+@media (max-width: 640px) {
+  html[data-theme] #container { display: block; width: auto; margin-top: 0; padding: 0 16px 60px; }
+  html[data-theme] #masthead { margin: 8px auto; }
+  html[data-theme="inertia"] #masthead { padding-left: 0; }
+  html[data-theme="helvetica"] #masthead { margin: 40px 0 0; }
+  html[data-theme] #main { padding: 0; margin-top: 0; }
+  html[data-theme] #side, html[data-theme] #side2 { padding: 16px 0 0; margin-top: 0; text-align: left; }
+  html[data-theme="pear"] #side2 p { text-align: left; }
+  html[data-theme="inertia"] #side { display: none; }
+  html[data-theme] hr.rule { max-width: 100%; }
+  html[data-theme="helvetica"] #main h1, html[data-theme="helvetica"] #main p, html[data-theme="helvetica"] #main h2, html[data-theme="helvetica"] #main h3, html[data-theme="helvetica"] #main h4, html[data-theme="helvetica"] #main ol, html[data-theme="helvetica"] #main ul, html[data-theme="helvetica"] #main dd, html[data-theme="helvetica"] #main pre { margin-left: 0; margin-right: 0; }
+  html[data-theme="helvetica"] #main .search-box { width: 100%; margin: 0; }
+  html[data-theme="helvetica"] #main time { position: static; display: block; width: auto; padding: 0; text-align: left; }
+  html[data-theme="helvetica"] #main .outright, html[data-theme="helvetica"] #main .outleft { float: none; display: block; width: auto; margin: .5em 0 .5em 1em; padding: 0; text-align: left; }
+  /* A page with tables of its own keeps them at Dean's widths and moves sideways inside the column */
+  html[data-wide] #main, html[data-table] #main { overflow-x: auto; }
+  #switcher { right: 8px; bottom: 8px; }
+}
