@@ -18,6 +18,7 @@
 
 @media (max-width: 660px) {
   #topnav, #tags, #showcommentslink, #hidecommentslink, #comments, #footer { width: auto; max-width: 400px; padding-left: 8px; padding-right: 8px; }
+  #about { width: auto; padding: 0 12px; }
   #thumbswrapper { width: auto; padding: 0 4px; }
   #thumbswrapper img { margin-right: 4px; }
 }
