@@ -53,7 +53,7 @@ starting in 1998.
 * 77 posts at [Cardigan Industries][ci] from March 2000–December 2001, his
   earlier site at `cardigan.com`, and all the book covers.
 * The [Daily Oliver][od], Dean’s photo log of his dogs Oliver and Hugo: 2,091
-  days from June 2002 to July 2010, with 12,213 comments by readers.
+  days from June 2002 to July 2010, with 12,567 comments by readers.
 
 [od]: https://textism.org/oliver/daily/
 [txhe]: https://textism.org/article/10
@@ -274,8 +274,8 @@ as a thumbnail only. Dean kept some early pictures on otherwords.net but
 I could not recover any photos from Wayback captures of that site.
 
 Dean changed the design of Daily Oliver several times. This archive shows every
-day in his last design, so the whole log reads as one. The 12,213 comments on
-1,341 days are kept, behind Dean’s own “Show comments” link. His 78 tag pages,
+day in his last design, so the whole log reads as one. The 12,567 comments on
+1,363 days are kept, behind Dean’s own “Show comments” link. His 78 tag pages,
 his year pages and his About page are here too.
 
 The “Daily Oliver” has a block in the sidebar in the four site designs that
