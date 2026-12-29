@@ -225,7 +225,7 @@ in their timezone.
 The Daily Oliver has [its own feed][odrss], and is on its own _nine_-year
 cycle: in 2026 it shows the pictures of 2002, in 2027 those of 2003, and so on
 to 2010 in 2034. Each day arrives on its date, at noon French time, and only
-days whose picture was recovered are in it (2,005 of 2,091). The Daily Oliver’s
+days whose picture was recovered are in it (2,010 of 2,091). The Daily Oliver’s
 busiest years, 2005 to 2007, have no turn on the home page’s five-year cycle,
 so this feed is the way to see them in “real time”.
 
@@ -274,10 +274,12 @@ included that one.)
 
 From June 30, 2002 Dean posted a photo of his dog Oliver, and later of Oliver’s
 brother Hugo, almost every day at `textism.com/oliver/daily/`. It ran until
-July 2010. The Wayback Machine holds 2,091 of these posts, and 1,995 of these
-captures include the full photo. Of the other 96, mostly from 2002, 17 survive
-as a thumbnail only. Dean kept some early pictures on otherwords.net but
-I could not recover any photos from Wayback captures of that site.
+July 2010. The Wayback Machine holds 2,091 of these posts, and 2,010 of them
+have the full photo: five from captures of an old server at `209.68.2.121`, and
+ten days from copies that a reader saved in 2003 and 2004. Of the other 81,
+mostly from 2002, 17 survive as a thumbnail only. Dean kept some early pictures
+on otherwords.net but I could not recover any photos from Wayback captures of
+that site.
 
 Dean changed the design of Daily Oliver several times. This archive shows every
 day in his last design, so the whole log reads as one. The 12,567 comments on
@@ -291,7 +293,7 @@ date.
 
 > [!NOTE]
 > Note that this archive’s earliest recovered Daily Oliver photo is from July
-> 14, 2002, and the photos are sparse until August 2002. So the live home page won’t
+> 9, 2002, and the photos are sparse until August 2002. So the live home page won’t
 > start showing fresh Oliver photos until that point in the Textism cycle
 > (July/August of 2027).
 
@@ -311,6 +313,8 @@ I did make some touch-ups to improve the experience:
   link showed an email address, the text has been kept but the `<a>` element is
   removed. If a `mailto:` link’s visible text was something other than an email
   address, I kept the link element but changed its `href` to `#`.
+* In the photo albums, 15 photos were recovered without their thumbnails. The
+  photo itself, shown small, stands in for each one.
 * The Textile dingus works again. It runs in the browser with `textile-js`, so
   the output can differ from what the original dingus would have given.
 * The copy of the [Vancouver Sun][vs] story that Dean kept on his own site is
