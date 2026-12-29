@@ -44,7 +44,7 @@ good. Everything here was pulled from the Internet Archive’s Wayback Machine,
 which has captures of `textism.com` starting in 2001 and `cardigan.com`
 starting in 1998.
 
-* 794 Textism posts from [Higher Education][txhe] (Feb 28, 2001) to [Good
+* 795 Textism posts from [Higher Education][txhe] (Feb 28, 2001) to [Good
   Faith][txgf] (Sep 10, 2008).
 * Dean’s [About][txa] page, Annotated Maunifesto, Evolution of Writing, Twenty
   Faces, tutorials, pages for his Refer and Word HTML Cleaner tools, twelve
@@ -169,6 +169,12 @@ a capture, which could make it off by a day.
 [txs]: https://textism.org/article/93
 [txntk]: https://textism.org/article/795
 
+The number of one post, [Vaitkunas Writes][txvw], is an estimate. Its only capture
+is the home page of March 5, 2001, which shows no post numbers. It comes just
+after post 12, and 13 is the next number with no post.
+
+[txvw]: https://textism.org/article/13
+
 ## Textism cycle
 
 When you visit the home page, you see Textism as it appeared on today’s date in
@@ -176,7 +182,7 @@ one of the years in a five-year cycle:
 
 | If you visit in… | …you see                                  |
 |------------------|-------------------------------------------|
-| 2026             | 2001 (397 posts)                          |
+| 2026             | 2001 (398 posts)                          |
 | 2027             | 2002 (226 posts)                          |
 | 2028             | 2003 (102 posts)                          |
 | 2029             | 2004 (20 posts)                           |
