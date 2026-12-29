@@ -44,7 +44,7 @@ good. Everything here was pulled from the Internet Archive’s Wayback Machine,
 which has captures of `textism.com` starting in 2001 and `cardigan.com`
 starting in 1998.
 
-* 795 Textism posts from [Higher Education][txhe] (Feb 28, 2001) to [Good
+* 790 Textism posts from [Higher Education][txhe] (Feb 28, 2001) to [Good
   Faith][txgf] (Sep 10, 2008).
 * Dean’s [About][txa] page, Annotated Maunifesto, Evolution of Writing, Twenty
   Faces, tutorials, pages for his Refer and Word HTML Cleaner tools, twelve
@@ -155,7 +155,7 @@ replaced these with the absolute/static dates rather than try to reproduce the
 relative dates with scripting. Most of the dates are the ones supplied by his
 Textpattern CMS in the site’s later years.
 
-There are 21 posts where the capture has a printed day and month with no year.
+There are 16 posts where the capture has a printed day and month with no year.
 These have been assigned the year from the first capture that shows it. One
 post, [Toward an Ad-Free Web][tafw], is dated by hand. Its only capture is from
 2002 and says just “MAR 1”, but its post number falls between posts of March
@@ -182,8 +182,8 @@ one of the years in a five-year cycle:
 
 | If you visit in… | …you see                                  |
 |------------------|-------------------------------------------|
-| 2026             | 2001 (398 posts)                          |
-| 2027             | 2002 (226 posts)                          |
+| 2026             | 2001 (394 posts)                          |
+| 2027             | 2002 (225 posts)                          |
 | 2028             | 2003 (102 posts)                          |
 | 2029             | 2004 (20 posts)                           |
 | 2030             | 2008 (44 posts, plus 5 from 2005–2006)    |
