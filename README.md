@@ -219,7 +219,7 @@ in their timezone.
 The Daily Oliver has [its own feed][odrss], and is on its own _nine_-year
 cycle: in 2026 it shows the pictures of 2002, in 2027 those of 2003, and so on
 to 2010 in 2034. Each day arrives on its date, at noon French time, and only
-days whose picture was recovered are in it (1,995 of 2,091). The Daily Oliver’s
+days whose picture was recovered are in it (2,005 of 2,091). The Daily Oliver’s
 busiest years, 2005 to 2007, have no turn on the home page’s five-year cycle,
 so this feed is the way to see them in “real time”.
 
