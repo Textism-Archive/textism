@@ -21,15 +21,19 @@ What follows are details about what’s in the archive, and the processes and
 editorial choices I used in reconstructing it. See also my [blog post][jdc]
 about my personal reasons for the project.
 
-### Comments and Contributions
+### Contributing 
 
 If you have an active blog or social media account, a post linking to
 `textism.org`, or to one of your favorite posts there, is a great way to keep
 Dean’s memory alive.
 
 If you can provide photos or posts from Dean’s sites that are currently missing
-from the archive, please open an issue on the GitHub repo (and be sure to note
-their provenance).
+from the archive, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Thanks to folks who reached out with additional finds and corrections!
+
+* Brad Crittenden
+* Jim Ray
 
 — [Joel Dueck](https://joeldueck.com)
 

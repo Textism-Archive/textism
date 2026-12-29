@@ -1,0 +1,35 @@
+name: I have something that’s missing
+description: Photos, posts or other pieces of Dean’s sites that aren’t in the archive
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Just send what you have, and I’ll fit it into the site and credit you for it. You don’t need to know anything about Git.
+
+        If you prefer to do more of the work yourself, see [CONTRIBUTING.md](https://github.com/Textism-Archive/textism/blob/main/CONTRIBUTING.md).
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you have?
+      description: Drag files into this box to attach them. **Please put photos in a zip file, so they keep their names.** For Daily Oliver photos, include the day each one was posted, if you know it.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where did it come from?
+      description: A Wayback Machine address, or how and roughly when you saved it. A guess is fine if you say it’s a guess.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How should I credit you?
+      description: Your name as you’d like it to appear. Leave this empty and I’ll use the name on your GitHub profile.
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/Textism-Archive/textism/blob/main/CODE_OF_CONDUCT.md)
+          required: true

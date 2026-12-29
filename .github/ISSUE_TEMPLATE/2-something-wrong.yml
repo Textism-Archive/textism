@@ -1,0 +1,17 @@
+name: Something’s wrong on the site
+description: A broken page, a wrong date, text that isn’t what Dean published
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What’s wrong?
+      description: Include a link to the page. If you know of a capture that shows how it should be, add that too.
+    validations:
+      required: true
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/Textism-Archive/textism/blob/main/CODE_OF_CONDUCT.md)
+          required: true
