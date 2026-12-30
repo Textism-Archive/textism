@@ -14,6 +14,11 @@ img { max-width: 100%; height: auto; }
 .rule { border: 0; margin: 0; }
 .lost { font-style: italic; color: #777; }
 .scroll { max-width: 100%; overflow-x: auto; }
+/* A sentence or paragraph that only one version of a post has, in brackets as an editor of Shakespeare
+   marks it. They are drawn here, so they are no part of Dean's text. The first hangs in the margin. */
+.variant::before, .variant::after { color: #999; }
+.variant::before { content: "["; position: absolute; margin-left: -0.25em; transform: translateX(-100%); }  /* From where the text starts */
+.variant::after { content: "\00a0]"; }
 .textile-dingus textarea { display: block; width: 100%; max-width: 450px; box-sizing: border-box; padding: 5px;
   font: 12px/1.4 Menlo, Monaco, monospace; }
 .textile-dingus button { font-size: 11px; padding: 3px 8px; margin: 0.6em 0; }
