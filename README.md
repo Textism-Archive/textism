@@ -139,15 +139,17 @@ touch-ups”](#repairs-and-touch-ups) below.
 
 I recovered all the posts I could, but there may be gaps. A post that was not
 present in any Wayback capture is not in this archive. Where captures differ,
-the archive has the fullest text that was preserved. Comments by readers appear
-only where a capture included them (ten Textism posts). The category
-assignments and post listings by category are also reconstructed from the
-captures.
+the archive generally shows Dean’s latest version. In one case ([Only
+Copy][txoc]) a line he seems to have removed is kept, in light gray brackets.
+Comments by readers appear only where a capture included them (ten Textism
+posts). The category assignments and post listings by category are also
+reconstructed from the captures.
 
 Three posts ([July 3, 2001][jul3], [Sep 11, 2001][sep11] and [June 21,
 2002][jun21]) never had a title; they consisted of a picture or a line of words
 under the date alone. In this archive, the date stands in for the title.
 
+[txoc]: https://textism.org/article/25
 [jul3]: https://textism.org/article/283
 [sep11]: https://textism.org/article/353
 [jun21]: https://textism.org/article/534
@@ -161,13 +163,13 @@ Textpattern CMS in the site’s later years.
 
 There are 16 posts where the capture has a printed day and month with no year.
 These have been assigned the year from the first capture that shows it. One
-post, [Toward an Ad-Free Web][tafw], is dated by hand. Its only capture is from
-2002 and says just “MAR 1”, but its post number falls between posts of March
-1 and 2, 2001, and Dean’s tutorial on the same subject is from that month.
+post, [Toward an Ad-Free Web][tafw], is dated by hand. The capture of its own
+page is from 2002 and says just “MAR 1”, but it’s also on the home page of March
+5, 2001, as “posted 4 days ago”.
 
-For 2 posts ([Snarky][txs] and [NTK][txntk]) where no capture gives an absolute
-date, it was calculated by subtracting the relative value from the date of
-a capture, which could make it off by a day.
+For 3 posts ([Snarky][txs], [NTK][txntk] and [Vaitkunas Writes][txvw]) where no
+capture gives an absolute date, it was calculated by subtracting the relative
+value from the date of a capture, which could make it off by a day.
 
 [tafw]: https://textism.org/article/17
 [txs]: https://textism.org/article/93
@@ -317,8 +319,8 @@ I did make some touch-ups to improve the experience:
   link showed an email address, the text has been kept but the `<a>` element is
   removed. If a `mailto:` link’s visible text was something other than an email
   address, I kept the link element but changed its `href` to `#`.
-* In the photo albums, 15 photos were recovered without their thumbnails. The
-  photo itself, shown small, stands in for each one.
+* In the photo albums, 15 photos were recovered without their thumbnails. Those
+  thumbnails were made from the photos for this archive.
 * The Textile dingus works again. It runs in the browser with `textile-js`, so
   the output can differ from what the original dingus would have given.
 * The copy of the [Vancouver Sun][vs] story that Dean kept on his own site is
