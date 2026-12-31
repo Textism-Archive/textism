@@ -314,6 +314,8 @@ I did make some touch-ups to improve the experience:
 * Any malformed URLs in links were fixed (e.g. `//http://`).
 * As [noted above](#dates), absolute dates are substituted for relative ones.
 * Stray template tags are removed.
+* In four posts and some Daily Oliver comments, characters garbled by encoding
+  errors (e.g. “ItÕs”) are repaired.
 * Ads, trackers, contact links and donation links are gone.
 * Email addresses of commenters have been removed.
 * Email links have been “deactivated”: where the visible text of a `mailto:`
