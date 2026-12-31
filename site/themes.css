@@ -325,7 +325,7 @@ html[data-wide]:not([data-theme="helvetica"]) #side, html[data-wide]:not([data-t
 html[data-theme="helvetica"] #main td :is(p, h1, h2, h3, h4, ol, ul, dd, pre) { margin-left: 0; margin-right: 0; }
 html[data-theme="helvetica"] #main td { padding: 3px; vertical-align: top; }
 
-/* Comments, from the months in 2003 when Dean allowed them */
+/* Comments, on the few posts of 2001 to 2003 where Dean asked for them */
 .comments { margin-top: 2em; }
 .comments ol { padding-left: 1.6em; }
 .comments li { margin-bottom: 1em; }
