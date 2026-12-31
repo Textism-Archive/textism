@@ -18,8 +18,14 @@
 .comment { overflow-wrap: break-word; }
 #wrapper > a img, #wrapper > img { max-width: 100%; height: auto; }
 
+/* Dean's caption, from his older designs, in the column that od.css gives the tags and the comments. The line
+   under its links is from his stylesheet of November 2006 (div.caption a). */
+#caption { width: 400px; padding: 3px 0; margin: 0 auto; text-align: left; }
+#caption p { margin-bottom: .5em; }
+#caption a { text-decoration: underline; }
+
 @media (max-width: 660px) {
-  #topnav, #tags, #showcommentslink, #hidecommentslink, #comments, #footer { width: auto; max-width: 400px; padding-left: 8px; padding-right: 8px; }
+  #topnav, #caption, #tags, #showcommentslink, #hidecommentslink, #comments, #footer { width: auto; max-width: 400px; padding-left: 8px; padding-right: 8px; }
   #about { width: auto; padding: 0 12px; }
   #thumbswrapper { width: auto; padding: 0 4px; }
   #thumbswrapper img { margin-right: 4px; }

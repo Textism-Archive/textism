@@ -293,6 +293,11 @@ day in his last design, so the whole log reads as one. The 12,589 comments on
 1,368 days are kept, behind Dean’s own “Show comments” link. His 78 tag pages,
 his year pages and his About page are here too.
 
+Dean’s earlier designs had a caption under some of the photos, which his last
+design left out. I have put back the 81 that survive, directly under the photo.
+Only 660 of the days were captured in an earlier design, so there may have been
+more.
+
 The “Daily Oliver” has a block in the sidebar in the four site designs that
 originally included it (Property Is Theft, Philology, Foxtism, Pear). The block
 shows the newest recovered Daily Oliver pic dated on or before that page’s

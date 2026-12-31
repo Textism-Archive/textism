@@ -6,7 +6,8 @@
 // out 2005 to 2007, 2009 and 2010; this one has them, slow years too.
 // Only days whose full picture was recovered are in the feed. A picture found later (see RECOVERED in
 // scripts/oliver.py) comes into it with the next build.
-// An item is the day's picture, its tags and the number of comments, and a link to the day's page.
+// An item is the day's picture, Dean's caption if it had one, its tags and the number of comments, and a link
+// to the day's page.
 // /oliver/feed?now=2030-01-02T12:00:00Z shows the feed as it will be at that time.
 //
 // All the data comes from /oliver/feed.json, which scripts/oliver.py writes.
@@ -28,9 +29,10 @@ function title(date) {
 export function rss(F, now, origin) {
   const list = items(F, now);
   const item = (p) => {
-    const [date, pic, w, h, tags, comments] = F.byDate.get(p.date);
+    const [date, pic, w, h, tags, comments, caption] = F.byDate.get(p.date);
     const url = origin + "/oliver/daily/" + date.replace(/-/g, "/") + "/";
     let body = `<p><a href="${url}"><img src="${origin}/oliver/img/full/${pic}" width="${w}" height="${h}" alt="${escape(p.title)}"></a></p>`;
+    if (caption) body += caption;  // HTML, as on the day's page
     if (tags) body += `<p>See also: ${escape(tags)}</p>`;
     if (comments) body += `<p><a href="${url}">${comments} comment${comments > 1 ? "s" : ""}</a></p>`;
     return "<item>\n<title>" + escape(p.title) + "</title>\n<link>" + escape(url) + "</link>\n"
