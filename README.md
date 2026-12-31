@@ -139,8 +139,9 @@ touch-ups”](#repairs-and-touch-ups) below.
 
 I recovered all the posts I could, but there may be gaps. A post that was not
 present in any Wayback capture is not in this archive. Where captures differ,
-the archive generally shows Dean’s latest version. In one case ([Only
-Copy][txoc]) a line he seems to have removed is kept, in light gray brackets.
+the archive generally shows Dean’s latest version. In two cases ([Only
+Copy][txoc] and [Vaitkunas Writes][txvw]) text he seems to have removed is kept,
+in light gray brackets.
 Comments by readers appear only where a capture included them (ten Textism
 posts). The category assignments and post listings by category are also
 reconstructed from the captures.
