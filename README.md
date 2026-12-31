@@ -60,6 +60,7 @@ starting in 1998.
   days from June 2002 to July 2010, with 12,589 comments by readers.
 
 [od]: https://textism.org/oliver/daily/
+[od1]: https://textism.org/oliver/2001/
 [txhe]: https://textism.org/article/10
 [txgf]: https://textism.org/2008/09/10/good.faith
 [txa]: https://textism.org/about
@@ -292,6 +293,11 @@ Dean changed the design of Daily Oliver several times. This archive shows every
 day in his last design, so the whole log reads as one. The 12,589 comments on
 1,368 days are kept, behind Dean’s own “Show comments” link. His 78 tag pages,
 his year pages and his About page are here too.
+
+Before the Daily, Dean had a page with eleven photos of Oliver as a puppy at
+`textism.com/oliver/`. That address later went to the Daily, as it does here, so
+the page is now at [/oliver/2001/][od1], and the bar at the top of the Daily links
+to it.
 
 Dean’s earlier designs had a caption under some of the photos, which his last
 design left out. I have put back the 81 that survive, directly under the photo.
