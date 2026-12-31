@@ -26,6 +26,62 @@
 <p>You <strong>must</strong> have access to a MySQL database on your server. Your database information will have to be entered into <code>config.php</code>, or none of this is going to fly.</p>
 <p>You <strong>must</strong> create a directory called <code>photos</code> in the root dir of your site, and chmod it to <code>0777</code> (<code>rwxrwxrwx</code>). Reasonable security concerns that arise will be addressed in a version or two, when all the logic files will reside in a different dir.</p>
 <p>Elsewise, setup and operation are pretty straightforward.</p>
+<h3>Installing Photos</h3>
+<p>After filling in your preferences in <code>config.php</code>, upload everything into your <code>/photos/</code> dir on the server. Load <code>/photos/setupdb.php</code> in your browser and follow the instructions. Your MySQL connection will be tested before tables are created. After this, you will enter login information required by the Photos maintainance page.</p>
+<p>For the sake of security, it is recommended that you delete or move the <code>setupdb.php</code> file once installation is complete</p>
+<p>Tip: if you go down a slippery path and want to start from scratch, it is possible to delete the Photos tables and your admin information by simply reloading <code>/photos/setupdb.php</code>.</p>
+<h3>A Few Matters of Organization</h3>
+<p>Fundamental to the running of this app is the way images are organized. Full-size images are stored in numbered directories, which contain a subdirectory of corresponding thumbnails (with <em>identical</em> file names):</p>
+<p><code>/photos/fullsize/thumbnails/</code></p>
+<p>When a new set is created, the directories</p>
+<p><code>/photos/[setid]/</code></p>
+<p>and</p>
+<p><code>/photos/[setid]/thumbs/</code></p>
+<p>are created by the script.</p>
+<p>It follows that a sensible person will mirror this structure locally on her machine: once images have been prepared for upload, it’s good to have them all in one place.</p>
+<h3>Preparing Files for Upload</h3>
+<p>Some logical steps:</p>
+<ul type="circle">
+<li>	Decide on a name for the set</li>
+<li>		Arrive at a firm quantity for the set (files can of course be added and subtracted later)</li>
+<li>		Prepare full-size images. On the Mac, I find that using GraphicConverter’s excellent Browser feature in combination with Adobe Imageready makes for quick and simple organization and preparation. In GC, the browser acts like the Finder, allowing you to drag and copy jpgs all over the place. You can open a full set of files at once by dragging them from GC to a photo application in the Dock, or set a key command to have selected images ‘open with…’ your preferred photo application.GraphicConverter can of course scale and crop images, but I find GC’s scaling quality lacking compared to Imagready, Photoshop and Fireworks.<br/>
+<br/>		Once in a photo editing app, it is pretty quick work to set a scaling preference for the cropping tool, and zip through all the open files, doing a ‘Save optimized as…’ for each.<br/>
+<br/>		Once the full-size images are ready and in their own folder, I simply create a subfolder called ‘thumbs’, into which a full set of the full-size images are copied. These in turn are opened en masse in Imageready, where they are either selectively cropped down to thumbnail size, or scaled all at once through a macro.</li>
+</ul>
+<h3>Using Photos</h3>
+<p>Simply load <code>/photos/maintain.php</code> and authorize yourself. No sets will have been created. Example steps to creating a set:</p>
+<ul type="circle">
+<li>Click on ‘create sets’</li>
+<li>Enter a set title and quantity</li>
+<li>Load up your full-size images into the form and hit upload</li>
+<li>Load up thumbnail images onto the following form and upload</li>
+<li>The set should be created and ready to go. From the front page (‘maintain sets’) you can access a listing of a set, and go to a detail view where captions can be entered, order changed, images deleted or replaced, etc.</li>
+</ul>
+<p>NB: sets, by default, are not visible to the world until you say so. The option to do so is on  the set view page.</p>
+<h3>Displaying Photos</h3>
+<p>The templates I’ve included are very basic. There are a couple rather like the photo pages on Textism, and a template for a listing of sets. These templates are pulled by <code>/photos/index.php</code>. If no variables are defined in the url that loads the page, then a set listing template is pulled. If a set (s) variable is detected, a set view template is pulled.</p>
+<h3>Designing Pages</h3>
+<p>To display set listings, sets of thumbnails, full-size images and popup lists of available sets on index.php, the placeholders are as follows.</p>
+<blockquote><code>&lt;?=setmenu()?&gt;</code></blockquote>
+<p>Gets called if no variables are set. Prints out a basic list of available sets. This will be more ‘designable’ in future versions.</p>
+<blockquote><code>&lt;?=thumbrow()?&gt;</code></blockquote>
+<p>Calls the thumbnails of the current set. There are two optional variables that can be fed to this function. A limit, and some CSS styling. These variables are place in parentheses. Examples:</p>
+<blockquote><code>&lt;?=thumbrow("6")?&gt;</code> <br/>
+	will print only the first six thumbnails in a set.</blockquote>
+<blockquote><code>&lt;?=thumbrow("6,6")?&gt;</code><br/>
+	is an ideal continuation of the previous example. It will print only six thumbnails of a set, starting at the seventh.</blockquote>
+<blockquote><code>&lt;?=thumbrow("12,6")?&gt;</code><br/>
+	will print only six thumbnails of a set, starting at the thirteenth, and so on.</blockquote>
+<p>If you want to use inline CSS styling on the thumbnails, this can be entered after a comma in the parentheses:</p>
+<blockquote><code>&lt;?=thumbrow("","margin-right:5px;")?&gt;</code><br/>
+	will put 5 pixels of spacing to the right of each thumbnail.</blockquote>
+<p>When designing pages, it’s a good idea to think of building containers into which the thumbnails will flow. If you have 12 thumbnails that are 50 px wide, for example, and you put <code>&lt;?=thumbrow()?&gt;</code> into a table cell or a div that is 150 pixels wide, you will get four rows of three thumbnails.</p>
+<blockquote><code>&lt;?=fullsize()?&gt;</code> </blockquote>
+<p>simply prints out the current fullsize picture wherever you want it to be.</p>
+<blockquote><code>&lt;?=optlist()?&gt; </code></blockquote>
+<p>generates a popup list of all currently visible sets.</p>
+<p>That’s it for now. Any glitch reports or suggestions are most welcome.</p>
+<blockquote>– Dean Allen, 23 Oct, 7:00 pm CET</blockquote>
 </article>
 <hr class="rule">
 <p class="nav"><a href="../article/612.html">&#8592; Photos</a> | <a href="../index.html?top=a613">Home</a> | <a href="../article/614.html">Idiocy &#8594;</a></p>
